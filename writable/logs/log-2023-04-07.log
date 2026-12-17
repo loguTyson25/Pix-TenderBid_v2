@@ -1,0 +1,56 @@
+CRITICAL - 2023-04-07 15:17:06 --> Call to a member function query() on null
+in APPPATH/Views/tender/ajaxGOInfo.php on line 61.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/ajaxGOInfo', [], true)
+ 4 APPPATH/Controllers/TendersController.php(368): view('tender/ajaxGOInfo', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->getGOdetails('2')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-04-07 16:39:30 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from w...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from w...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from w...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1627): CodeIgniter\Database\BaseConnection->query('Select * from w...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->edit('27')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-04-07 16:39:30 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1627): CodeIgniter\Database\BaseConnection->query('Select * from work_type where work_type_main_id=')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('27')
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-04-07 16:40:01 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from w...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from w...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from w...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1627): CodeIgniter\Database\BaseConnection->query('Select * from w...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->edit('27')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-04-07 16:40:01 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1627): CodeIgniter\Database\BaseConnection->query('Select * from work_type where work_type_main_id=')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('27')
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-07 17:26:05 --> Function name must be a string
+in APPPATH/Views/tender/editTender.php on line 215.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editTender', [], true)
+ 4 APPPATH/Controllers/TendersController.php(1652): view('tender/editTender', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('32')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

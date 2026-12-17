@@ -1,0 +1,87 @@
+CRITICAL - 2023-09-29 09:45:31 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 198.
+ 1 APPPATH/Views/reports/goAnalytics.php(198): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 198, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(656): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-29 09:46:54 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/goAnalytics.php(200): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/goAnaly...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(656): view('reports/goAnaly...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-09-29 09:46:54 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/goAnalytics.php(200): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(656): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-29 11:49:56 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 45.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(658): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-29 11:50:54 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 45.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(658): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-29 11:57:29 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 47.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(658): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-29 11:58:22 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 47.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(658): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-29 12:02:43 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 47.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(660): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

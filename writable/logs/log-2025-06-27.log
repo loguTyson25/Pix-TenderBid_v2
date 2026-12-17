@@ -1,0 +1,898 @@
+CRITICAL - 2025-06-27 07:06:46 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/tenderAnalytics.php on line 102.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(102): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/tenderAnalytics.php', 102, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(661): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 07:07:15 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/tenderAnalytics.php on line 102.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(102): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/tenderAnalytics.php', 102, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(661): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 08:39:51 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 09:05:47 --> mysqli_sql_exception: Table 'etendertahdco_tips.service_types' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(715): App\Models\ReportsModel->fetchData('service_types')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-06-27 09:05:47 --> Table 'etendertahdco_tips.service_types' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `service_types`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(715): App\Models\ReportsModel->fetchData('service_types')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 09:55:55 --> mysqli_sql_exception: Table 'etendertahdco_tips.categories' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(716): App\Models\ReportsModel->fetchData('categories')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-06-27 09:55:55 --> Table 'etendertahdco_tips.categories' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `categories`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(716): App\Models\ReportsModel->fetchData('categories')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 10:00:37 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:01:00 --> mysqli_sql_exception: Unknown column 'cat.category_name' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:01:00 --> Unknown column 'cat.category_name' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.service_type
+            LEFT JOIN tender_category_type cat ON cat.category_id = ti.category_id
+            WHERE 1=1 AND tender_govt_id = \'206\' AND gopackageNo = \'Package 1\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:13:03 --> mysqli_sql_exception: Unknown column 'ti.service_type' in 'ON' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:13:03 --> Unknown column 'ti.service_type' in 'ON'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.category_id
+            WHERE 1=1 AND tender_govt_id = \'206\' AND gopackageNo = \'Package 1\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:14:46 --> mysqli_sql_exception: Unknown column 'ti.category_id' in 'ON' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:14:46 --> Unknown column 'ti.category_id' in 'ON'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.category_id
+            WHERE 1=1 AND tender_govt_id = \'206\' AND gopackageNo = \'Package 1\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 10:15:15 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/tenderAnalytics.php on line 135.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(135): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/tenderAnalytics.php', 135, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(843): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:17:52 --> mysqli_sql_exception: Unknown column 'service_type' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:17:52 --> Unknown column 'service_type' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND service_type = \'New\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:35:13 --> mysqli_sql_exception: Unknown column 'service_type' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:35:13 --> Unknown column 'service_type' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.category_id
+            WHERE 1=1 AND service_type = \'New\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 10:49:45 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:53:04 --> mysqli_sql_exception: Unknown column 'tender_notification_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:53:04 --> Unknown column 'tender_notification_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND DATE(tender_notification_date) = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:54:28 --> mysqli_sql_exception: Column 'tender_announcement_date' in WHERE is ambiguous in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:54:28 --> Column 'tender_announcement_date' in WHERE is ambiguous
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(784): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND DATE(tender_announcement_date) = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:57:54 --> mysqli_sql_exception: Unknown column 'ti.tender_notification_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(785): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:57:54 --> Unknown column 'ti.tender_notification_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(785): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND DATE(ti.tender_notification_date) = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 10:59:46 --> mysqli_sql_exception: Unknown column 'ti.tender_notification_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(786): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 10:59:46 --> Unknown column 'ti.tender_notification_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(786): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND DATE(ti.tender_notification_date) = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:00:18 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(806): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:00:18 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(806): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:02:48 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:02:48 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:09:28 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:09:28 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:09:39 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:09:39 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(807): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:14:56 --> mysqli_sql_exception: execute command denied to user 'tahdcotips'@'localhost' for routine 'ti.DATE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(793): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:14:56 --> execute command denied to user 'tahdcotips'@'localhost' for routine 'ti.DATE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(793): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND ti.DATE(tender_announcement_date) = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:19:06 --> mysqli_sql_exception: Unknown column 'ti.Array' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:19:06 --> Unknown column 'ti.Array' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND ti.Array = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:19:10 --> mysqli_sql_exception: Unknown column 'ti.Array' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:19:10 --> Unknown column 'ti.Array' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND ti.Array = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:23:38 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:23:38 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:30:48 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:30:48 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:31:19 --> mysqli_sql_exception: Unknown column 'ti.Array' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:31:19 --> Unknown column 'ti.Array' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(794): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                ti.*,
+                dv.division_name, 
+                d.district_name, 
+                dept.department_name,
+                s.Sname AS SchemeName, 
+                go.govt_order_name, 
+                go_number, 
+                go_date, 
+                go_final_amount, 
+                go_package_number,
+                wt_main.work_type_main AS work_type_main_name,
+                wt_sub.work_type_sub AS work_type_sub_name,
+                service.service_type_main AS service_type_name,
+                cat.category_type_main AS category_name
+            FROM tender_initiation ti
+            LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+            LEFT JOIN districts d ON d.district_id = ti.tender_district
+            LEFT JOIN departments dept ON dept.department_id = ti.department_id
+            LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+            LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+            LEFT JOIN work_type wt_sub ON wt_sub.work_type_id = ti.work_type_sub_cat_id
+            LEFT JOIN work_type wt_main ON wt_main.work_type_id = ti.work_type_main_cat_id
+            LEFT JOIN tender_service_type service ON service.service_type_main_id = ti.work_Service_type
+            LEFT JOIN tender_category_type cat ON cat.category_type_main_id = ti.work_type_cat
+            WHERE 1=1 AND ti.Array = \'2025-06-26\'
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 11:31:55 --> mysqli_sql_exception: Unknown column 'ti.tender_announcement_date' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 11:31:55 --> Unknown column 'ti.tender_announcement_date' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND DATE(ti.tender_announcement_date) = \'2025-06-26\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 11:34:59 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 12:11:52 --> mysqli_sql_exception: Unknown column 'ti.tender_govt_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 12:11:52 --> Unknown column 'ti.tender_govt_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND ti.tender_govt_id = \'205\' AND ti.gopackageNo = \'Package 2\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 12:13:39 --> mysqli_sql_exception: Unknown column 'ti.tender_govt_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 12:13:39 --> Unknown column 'ti.tender_govt_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND ti.tender_govt_id = \'205\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-27 12:19:10 --> mysqli_sql_exception: Unknown column 'ti.tender_govt_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-06-27 12:19:10 --> Unknown column 'ti.tender_govt_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(810): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM tender_initiation WHERE 1=1 AND ti.tender_govt_id = \'205\' AND tender_district = \'17\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 12:26:23 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-27 12:27:30 --> You must set the database table to be used with your query.
+in SYSTEMPATH/Database/BaseConnection.php on line 882.
+ 1 SYSTEMPATH/Model.php(641): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH/Model.php(831): CodeIgniter\Model->builder()
+ 3 APPPATH/Controllers/ReportsController.php(682): CodeIgniter\Model->__call('getTenderRefsByPackage', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

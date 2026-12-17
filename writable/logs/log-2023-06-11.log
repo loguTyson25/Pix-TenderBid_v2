@@ -1,0 +1,234 @@
+ERROR - 2023-06-11 07:44:08 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(778): view('tender/initiate', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-06-11 07:44:08 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(778): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 07:44:43 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(778): view('tender/initiate', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-06-11 07:44:43 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(778): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 07:45:08 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(778): view('tender/initiate', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-06-11 07:45:08 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(778): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 07:46:29 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(778): view('tender/initiate', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-06-11 07:46:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/tender/initiate.php(161): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(778): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 07:51:03 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from  ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from  ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from  ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/initiate.php(166): CodeIgniter\Database\BaseConnection->query('Select * from  ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(780): view('tender/initiate', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-06-11 07:51:03 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/tender/initiate.php(166): CodeIgniter\Database\BaseConnection->query('Select * from  tender_initiation where tender_govt_id = ')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(780): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 07:52:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from g...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from g...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from g...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(777): CodeIgniter\Database\BaseConnection->query('select * from g...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->create()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-06-11 07:52:47 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(777): CodeIgniter\Database\BaseConnection->query('select * from govt_orders where govt_order_id=')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 07:53:51 --> Illegal string offset 'govt_order_id'
+in APPPATH/Views/tender/initiate.php on line 129.
+ 1 APPPATH/Views/tender/initiate.php(129): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'govt_order_id\'', 'APPPATH/Views/tender/initiate.php', 129, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(785): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 07:54:59 --> Illegal string offset 'govt_order_id'
+in APPPATH/Views/tender/initiate.php on line 210.
+ 1 APPPATH/Views/tender/initiate.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'govt_order_id\'', 'APPPATH/Views/tender/initiate.php', 210, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(785): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 09:33:15 --> Illegal string offset 'tender_announcement_date'
+in APPPATH/Views/tender/initiate.php on line 380.
+ 1 APPPATH/Views/tender/initiate.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'tender_announcement_date\'', 'APPPATH/Views/tender/initiate.php', 380, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(785): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 09:38:02 --> Call to undefined function eVar()
+in APPPATH/Views/tender/initiate.php on line 380.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 4 APPPATH/Controllers/TendersController.php(785): view('tender/initiate', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-11 09:49:22 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 8 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select a.*,b.go...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select a.*,b.go...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select a.*,b.go...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(101): CodeIgniter\Database\BaseConnection->query('select a.*,b.go...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2238): getTenderDetails('\xEB')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->edit('\xEB')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-06-11 09:49:22 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 8
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(101): CodeIgniter\Database\BaseConnection->query('select a.*,b.govt_order_name,b.go_number,b.go_amount,b.go_date,c.division_id,c.division_name,d.district_id,d.district_name,e.work_type_id,e.work_type_main,e.work_type_sub,f.bid_type
+         FROM tender_initiation a 
+         join govt_orders b on a.tender_govt_id = b.govt_order_id 
+         join divisions c on a.tender_division = c.division_id 
+         join districts d on a.tender_district = d.district_id 
+         join work_type e on a.work_type_sub_cat_id = e.work_type_id
+         join bid_type f on a.tender_bid_type = f.bid_type_id
+         where a.tender_initiation_id =ë')
+ 2 APPPATH/Controllers/TendersController.php(2238): getTenderDetails('ë')
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('ë')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 10:40:04 --> Cannot use object of type stdClass as array
+in APPPATH/Controllers/TendersController.php on line 2259.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('61')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-11 10:41:02 --> syntax error, unexpected ';', expecting ')'
+in APPPATH/Controllers/TendersController.php on line 2272.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/TendersController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TendersController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TendersController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\TendersController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\TendersController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

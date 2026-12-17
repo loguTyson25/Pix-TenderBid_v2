@@ -1,0 +1,910 @@
+CRITICAL - 2025-05-14 05:42:25 --> syntax error, unexpected 'if' (T_IF)
+in APPPATH/Views/contractors/home.php on line 77.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(163): view('contractors/home', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:42:58 --> syntax error, unexpected 'if' (T_IF)
+in APPPATH/Views/contractors/home.php on line 77.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(163): view('contractors/home', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:43:55 --> syntax error, unexpected 'if' (T_IF)
+in APPPATH/Views/contractors/home.php on line 77.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(163): view('contractors/home', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 05:43:58 --> syntax error, unexpected 'if' (T_IF)
+in APPPATH/Views/contractors/home.php on line 77.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(163): view('contractors/home', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:57:57 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 05:57:57 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 05:58:02 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 05:58:02 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:06:31 --> Call to a member function get() on null
+in APPPATH/Views/contractors/edit.php on line 262.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3626): view('contractors/edit', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('600')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:30:32 --> Invalid file: "loginv2.php"
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('loginv2.php')
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('loginv2', [], true)
+ 3 APPPATH/Controllers/Home.php(15): view('loginv2')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Home->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:33:03 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 343.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:33:55 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 343.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:34:01 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 343.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:44:21 --> Function name must be a string
+in APPPATH/Controllers/ContractorsController.php on line 354.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:50:15 --> Function name must be a string
+in APPPATH/Controllers/ContractorsController.php on line 357.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:56:47 --> syntax error, unexpected end of file
+in APPPATH/Views/common/sidebar.php on line 331.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/home.php(42): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(241): view('contractors/home', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 06:57:03 --> syntax error, unexpected end of file
+in APPPATH/Views/common/sidebar.php on line 331.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/home.php(42): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(241): view('contractors/home', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:07:27 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 07:07:27 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:07:46 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 07:07:46 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:08:01 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 07:08:01 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:08:02 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 07:08:02 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 07:09:03 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT \r\n    ti...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT \r\n    ti...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT \r\n    ti...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT \r\n    ti...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-14 07:09:03 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'and ti.tender_division IN('2')' at line 32
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2467): CodeIgniter\Database\BaseConnection->query('SELECT 
+    ti.tender_ref_number AS tref_number,
+    COALESCE(s.Sname, \'No Scheme Assigned\') AS SchemeName, -- Fix for NULL scheme names
+    cst.boq_amount AS work_value,
+    cst.created_at AS published_on,
+    dt.division_name AS tender_division,
+    dit.district_name AS tender_district,
+    c.contractor_number AS con_number,
+    c.contractor_name AS con_name,
+    c.contractor_companyname AS con_com_name,
+    d.division_name AS con_division,
+    di.district_name AS con_district,
+    cc.category_name AS cat_name,
+    ccl.class_name AS class_name,
+    c.contractor_mobile AS con_mobile
+FROM contractor_submitted_tenders cst 
+LEFT JOIN tender_initiation ti ON cst.tender_id = ti.tender_initiation_id
+LEFT JOIN contractors c ON cst.contractor_id = c.contractor_id
+LEFT JOIN divisions d ON c.contractor_company_division = d.division_id
+LEFT JOIN districts di ON c.contractor_company_district = di.district_id
+LEFT JOIN divisions dt ON ti.tender_division = dt.division_id
+LEFT JOIN districts dit ON ti.tender_district = dit.district_id
+LEFT JOIN contractor_category cc ON c.contractor_category = cc.category_id
+LEFT JOIN contractor_class ccl ON c.contractor_class = ccl.class_id 
+LEFT JOIN scheme s ON ti.SchemeName = s.Sid
+WHERE c.contractor_status = 1 
+AND ti.tender_ref_number IS NOT NULL
+AND dt.division_name IS NOT NULL 
+AND dit.district_name IS NOT NULL 
+AND di.district_name IS NOT NULL;
+
+                                                    and ti.tender_division IN(\'2\') ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:26:24 --> whereIn() expects $values to be of type array or closure
+in SYSTEMPATH/Database/BaseBuilder.php on line 926.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(813): CodeIgniter\Database\BaseBuilder->_whereIn('contractor_division', '2', false, 'AND ', null)
+ 2 SYSTEMPATH/Model.php(839): CodeIgniter\Database\BaseBuilder->whereIn('contractor_division', '2')
+ 3 APPPATH/Controllers/ContractorsController.php(155): CodeIgniter\Model->__call('whereIn', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 07:56:00 --> syntax error, unexpected 'public' (T_PUBLIC)
+in APPPATH/Controllers/ContractorsController.php on line 853.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:38:02 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:38:59 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:39:10 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:39:28 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:41:16 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:42:08 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:42:26 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:44:06 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:46:26 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 30.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:48:55 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 17.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:51:29 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 17.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:51:37 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 17.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:51:57 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 17.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 08:53:24 --> syntax error, unexpected end of file, expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/Home.php on line 17.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Home.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:26:10 --> Call to a member function where() on array
+in APPPATH/Views/contractors/contractorHome.php on line 10.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(327): view('contractors/contractorHome', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 09:28:18 --> syntax error, unexpected '<', expecting end of file
+in APPPATH/Views/contractors/contractorHome.php on line 44.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(327): view('contractors/contractorHome', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 10:04:12 --> syntax error, unexpected '--' (T_DEC)
+in APPPATH/Views/contractors/contractorHome.php on line 10.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(312): view('contractors/contractorHome', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 11:58:36 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 192.
+ 1 APPPATH/Views/settings/home.php(192): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 192, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 12:05:17 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 192.
+ 1 APPPATH/Views/settings/home.php(192): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 192, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 12:06:36 --> mysqli_sql_exception: Table 'etendertahdco_tips.service_type_main_category' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(39): App\Models\ReportsModel->fetchData('service_type_ma...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-14 12:06:36 --> Table 'etendertahdco_tips.service_type_main_category' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `service_type_main_category`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(39): App\Models\ReportsModel->fetchData('service_type_main_category')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 13:02:54 --> Too few arguments to function App\Controllers\TendersController::checkDateChangeAndNotify(), 3 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php on line 693 and exactly 4 expected
+in APPPATH/Controllers/TendersController.php on line 957.
+ 1 APPPATH/Controllers/TendersController.php(693): App\Controllers\TendersController->checkDateChangeAndNotify('2026-11-13T00:00', '2026-11-20T00:00', 'Testing purpose123')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 13:21:09 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 255.
+ 1 APPPATH/Views/settings/home.php(255): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 255, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(71): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 13:27:03 --> Call to undefined function App\Controllers\getActiveContractor()
+in APPPATH/Controllers/TendersController.php on line 1023.
+ 1 APPPATH/Controllers/TendersController.php(865): App\Controllers\TendersController->checkDateChangeAndNotify('2026-11-20T00:00', '2025-05-30T00:00', 'Testing purpose123')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-14 14:35:30 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1686): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(605): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(168): CodeIgniter\Model->countAllResults()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-14 14:35:30 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1686): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `contractors`
+WHERE `contractor_division` IN :contractor_division:', [...], false)
+ 2 SYSTEMPATH/Model.php(605): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH/Controllers/ContractorsController.php(168): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 15:59:04 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:08 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:09 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:09 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:09 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:09 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3010.
+ 1 APPPATH/Views/common/footer.php(3010): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3010, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:53 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 APPPATH/Views/common/footer.php(3046): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3046, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:00:57 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 APPPATH/Views/common/footer.php(3046): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3046, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:01:31 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 APPPATH/Views/common/footer.php(3046): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3046, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:01:38 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 APPPATH/Views/common/footer.php(3046): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3046, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:02:14 --> Use of undefined constant st - assumed 'st' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 APPPATH/Views/common/footer.php(3046): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant st - assumed \'st\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/common/footer.php', 3046, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/common/footer.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 5 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 16:03:02 --> Call to undefined function alert()
+in APPPATH/Views/common/footer.php on line 3046.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/footer', [], true)
+ 4 APPPATH/Controllers/Settings.php(74): view('common/footer', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 17:26:13 --> Call to a member function getGet() on null
+in APPPATH/Views/reports/tenderAnalytics.php on line 96.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(442): view('reports/tenderAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 18:10:06 --> preg_match() expects parameter 2 to be string, array given
+in SYSTEMPATH/Email/Email.php on line 963.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match() expects parameter 2 to be string, array given', 'SYSTEMPATH/Email/Email.php', 963, [...])
+ 2 SYSTEMPATH/Email/Email.php(963): preg_match('/\\<(.*)\\>/', [...], null)
+ 3 SYSTEMPATH/Email/Email.php(603): CodeIgniter\Email\Email->cleanEmail([...])
+ 4 APPPATH/Controllers/TendersController.php(1042): CodeIgniter\Email\Email->setBCC([...])
+ 5 APPPATH/Controllers/TendersController.php(865): App\Controllers\TendersController->checkDateChangeAndNotify('2025-05-16T00:00', '2025-05-31T00:00', 'CHN_CGL_TESTING1305')
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-14 18:13:56 --> preg_match() expects parameter 2 to be string, array given
+in SYSTEMPATH/Email/Email.php on line 963.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match() expects parameter 2 to be string, array given', 'SYSTEMPATH/Email/Email.php', 963, [...])
+ 2 SYSTEMPATH/Email/Email.php(963): preg_match('/\\<(.*)\\>/', [...], null)
+ 3 SYSTEMPATH/Email/Email.php(603): CodeIgniter\Email\Email->cleanEmail([...])
+ 4 APPPATH/Controllers/TendersController.php(1043): CodeIgniter\Email\Email->setBCC([...])
+ 5 APPPATH/Controllers/TendersController.php(865): App\Controllers\TendersController->checkDateChangeAndNotify('2025-05-31T00:00', '2025-06-07T00:00', 'CHN_CGL_TESTING1305')
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

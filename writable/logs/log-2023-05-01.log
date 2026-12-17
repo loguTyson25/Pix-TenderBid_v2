@@ -1,0 +1,150 @@
+CRITICAL - 2023-05-01 17:50:55 --> syntax error, unexpected '<'
+in APPPATH/Views/tender/viewAndopenSession.php on line 857.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1437): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('52')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-01 18:05:16 --> mysqli_sql_exception: Table 'tahdcotips.tender_initation' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(611): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/openTendersList.php(107): showOpeningDate('53')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/openTend...', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1337): view('tender/openTend...', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->openTendersList()
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2023-05-01 18:05:16 --> Table 'tahdcotips.tender_initation' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(611): CodeIgniter\Database\BaseConnection->query('select * from tender_initation where tender_initiation_id =53')
+ 2 APPPATH/Views/tender/openTendersList.php(107): showOpeningDate('53')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/openTendersList.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/openTendersList', [], true)
+ 6 APPPATH/Controllers/TendersController.php(1337): view('tender/openTendersList', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->openTendersList()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-01 19:15:37 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND tender_id =  AND session_step_name = "financial_bid"' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1705): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-05-01 19:15:37 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND tender_id =  AND session_step_name = "financial_bid"' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1705): CodeIgniter\Database\BaseConnection->query('select * from tender_session_info where contractor_id = AND tender_id =  AND session_step_name = "financial_bid"')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-01 19:17:19 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND tender_id =  AND session_step_name = "financial_bid"' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1705): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-05-01 19:17:19 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND tender_id =  AND session_step_name = "financial_bid"' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1705): CodeIgniter\Database\BaseConnection->query('select * from tender_session_info where contractor_id = AND tender_id =  AND session_step_name = "financial_bid"')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 19:24:45 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::last_query()
+in APPPATH/Controllers/TendersController.php on line 1734.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 19:26:25 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::last_query()
+in APPPATH/Controllers/TendersController.php on line 1734.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 19:31:43 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::last_query()
+in APPPATH/Controllers/TendersController.php on line 1736.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-01 19:35:29 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '0, 1, 2, 3, 4, 5, 6, 7) VALUES (:0:, :1:, :2:, :3:, :4:, :5:, :6:, :7:)' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `bo...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `bo...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `bo...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `bo...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1739): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-05-01 19:35:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '0, 1, 2, 3, 4, 5, 6, 7) VALUES (:0:, :1:, :2:, :3:, :4:, :5:, :6:, :7:)' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `boq_materials_contractors_negotiated` (0, 1, 2, 3, 4, 5, 6, 7) VALUES (:0:, :1:, :2:, :3:, :4:, :5:, :6:, :7:)', [...], false)
+ 2 APPPATH/Controllers/TendersController.php(1739): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->ajaxPostFinancialBidBOQ()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 20:39:39 --> The route for "http://etender.pixoustech.com/viewAndapplyTender/54" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 2 SYSTEMPATH/Common.php(869): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 APPPATH/Views/contractors/viewandApply.php(494): redirect('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/viewandApply.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/viewandApply', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(229): view('contractors/viewandApply', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('54')
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 20:39:48 --> The route for "http://etender.pixoustech.com/viewAndapplyTender/54" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 2 SYSTEMPATH/Common.php(869): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 APPPATH/Views/contractors/viewandApply.php(494): redirect('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/viewandApply.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/viewandApply', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(229): view('contractors/viewandApply', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('54')
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-01 20:40:05 --> The route for "http://etender.pixoustech.com/viewAndapplyTender/54" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 2 SYSTEMPATH/Common.php(869): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 APPPATH/Views/contractors/viewandApply.php(494): redirect('http://etender.pixoustech.com/viewAndapplyTender/54')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/viewandApply.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/viewandApply', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(229): view('contractors/viewandApply', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('54')
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

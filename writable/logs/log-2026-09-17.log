@@ -1,0 +1,7 @@
+CRITICAL - 2026-09-17 14:48:12 --> Typed property App\Services\SsoService::$apiKey must be string, null used
+in APPPATH/Services/SsoService.php on line 16.
+ 1 APPPATH/Controllers/Auth.php(41): App\Services\SsoService->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Auth->callback()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,112 @@
+CRITICAL - 2023-05-18 15:58:28 --> syntax error, unexpected end of file
+in APPPATH/Helpers/tender_helper.php on line 475.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/ReportsController.php(18): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 16:06:08 --> syntax error, unexpected ',', expecting ')'
+in APPPATH/Views/reports/goAnalytics.php on line 90.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 3 APPPATH/Controllers/ReportsController.php(612): view('reports/goAnalytics', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-18 16:15:23 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%7%' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(486): App\Models\ReportsModel->fetchData('govt_orders', 'go_status IS NO...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-05-18 16:15:23 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%7%' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `govt_orders`
+WHERE `go_status` IS NOT NULL AND `department_id` = 4 AND `work_type_sub_cat_id` LIKE %7%', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(486): App\Models\ReportsModel->fetchData('govt_orders', 'go_status IS NOT NULL AND department_id = 4 AND work_type_sub_cat_id LIKE %7%')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 16:31:28 --> syntax error, unexpected '?>'
+in APPPATH/Views/reports/goAnalytics.php on line 111.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 3 APPPATH/Controllers/ReportsController.php(612): view('reports/goAnalytics', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 16:43:20 --> Call to undefined function App\Controllers\getDepartmentNamebyid()
+in APPPATH/Controllers/ReportsController.php on line 556.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 16:46:29 --> syntax error, unexpected end of file
+in APPPATH/Helpers/tender_helper.php on line 132.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/ReportsController.php(18): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 19:09:18 --> syntax error, unexpected ','
+in APPPATH/Controllers/ContractorsController.php on line 1229.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-18 19:34:10 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-05-18 19:34:10 --> 
+CRITICAL - 2023-05-18 19:40:50 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 1567.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('147')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-18 19:41:43 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-05-18 19:41:43 --> 
+CRITICAL - 2023-05-18 19:58:51 --> preg_match() expects parameter 2 to be string, array given
+in SYSTEMPATH/Email/Email.php on line 963.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match() expects parameter 2 to be string, array given', 'SYSTEMPATH/Email/Email.php', 963, [...])
+ 2 SYSTEMPATH/Email/Email.php(963): preg_match('/\\<(.*)\\>/', [...], null)
+ 3 SYSTEMPATH/Email/Email.php(603): CodeIgniter\Email\Email->cleanEmail([...])
+ 4 APPPATH/Controllers/ContractorsController.php(1589): CodeIgniter\Email\Email->setBCC([...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('147')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 19:59:02 --> preg_match() expects parameter 2 to be string, array given
+in SYSTEMPATH/Email/Email.php on line 963.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'preg_match() expects parameter 2 to be string, array given', 'SYSTEMPATH/Email/Email.php', 963, [...])
+ 2 SYSTEMPATH/Email/Email.php(963): preg_match('/\\<(.*)\\>/', [...], null)
+ 3 SYSTEMPATH/Email/Email.php(603): CodeIgniter\Email\Email->cleanEmail([...])
+ 4 APPPATH/Controllers/ContractorsController.php(1589): CodeIgniter\Email\Email->setBCC([...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('147')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-18 19:59:20 --> implode(): Invalid arguments passed
+in APPPATH/Controllers/ContractorsController.php on line 1589.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'implode(): Invalid arguments passed', 'APPPATH/Controllers/ContractorsController.php', 1589, [...])
+ 2 APPPATH/Controllers/ContractorsController.php(1589): implode(',', 'gokila.g@gmail.com,tamilsap@gmail.com')
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('147')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

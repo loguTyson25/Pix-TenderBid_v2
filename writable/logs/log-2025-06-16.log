@@ -1,0 +1,85 @@
+CRITICAL - 2025-06-16 05:31:25 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 106.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->createGO()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 06:56:34 --> Call to a member function model() on null
+in APPPATH/Controllers/TendersController.php on line 368.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 06:58:28 --> Declaration of App\Models\GoPackageWorkModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+in APPPATH/Models/GoPackageWorkModel.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-16 07:04:53 --> array_merge(): Expected parameter 1 to be an array, null given
+in APPPATH/Controllers/TendersController.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_merge(): Expected parameter 1 to be an array, null given', 'APPPATH/Controllers/TendersController.php', 378, [...])
+ 2 APPPATH/Controllers/TendersController.php(378): array_merge(null, [...])
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 07:06:04 --> array_merge(): Expected parameter 1 to be an array, null given
+in APPPATH/Controllers/TendersController.php on line 378.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_merge(): Expected parameter 1 to be an array, null given', 'APPPATH/Controllers/TendersController.php', 378, [...])
+ 2 APPPATH/Controllers/TendersController.php(378): array_merge(null, [...])
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 09:02:47 --> Cannot use object of type stdClass as array
+in APPPATH/Views/tender/editGO.php on line 168.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', [], true)
+ 4 APPPATH/Controllers/TendersController.php(625): view('tender/editGO', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editGO('172')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-16 09:43:20 --> mysqli_sql_exception: Unknown column '$govt_order_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('DELETE FROM `go...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `go...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `go...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2777): CodeIgniter\Database\BaseConnection->query('DELETE FROM `go...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(455): CodeIgniter\Database\BaseBuilder->delete()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(1065): CodeIgniter\Model->doDelete(NULL, false)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(658): CodeIgniter\BaseModel->delete()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-06-16 09:43:20 --> Unknown column '$govt_order_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2777): CodeIgniter\Database\BaseConnection->query('DELETE FROM `goverment_order_package_works`
+WHERE `$govt_order_id` = :$govt_order_id:
+AND `id` NOT IN :id:', [...], false)
+ 2 SYSTEMPATH/Model.php(455): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH/BaseModel.php(1065): CodeIgniter\Model->doDelete(null, false)
+ 4 APPPATH/Controllers/TendersController.php(658): CodeIgniter\BaseModel->delete()
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 14:09:42 --> syntax error, unexpected '>'
+in APPPATH/Views/tender/editGO.php on line 196.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', [], true)
+ 3 APPPATH/Controllers/TendersController.php(627): view('tender/editGO', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editGO('173')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-16 14:20:55 --> syntax error, unexpected '>'
+in APPPATH/Views/tender/initiate.php on line 129.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1200): view('tender/initiate', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

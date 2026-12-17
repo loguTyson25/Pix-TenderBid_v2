@@ -1,0 +1,10 @@
+CRITICAL - 2025-06-23 12:22:16 --> Call to a member function modify() on bool
+in APPPATH/Views/tender/initiate.php on line 340.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 4 APPPATH/Controllers/TendersController.php(1208): view('tender/initiate', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

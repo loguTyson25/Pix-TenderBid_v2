@@ -1,0 +1,877 @@
+CRITICAL - 2025-05-19 04:27:07 --> Call to undefined function getTenderInitiationDocs()
+in APPPATH/Views/reports/tenderAnalytics.php on line 132.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(449): view('reports/tenderAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 04:35:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT division...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT division...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT division...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(148): CodeIgniter\Database\BaseConnection->query('SELECT division...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(449): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 04:35:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(148): CodeIgniter\Database\BaseConnection->query('SELECT division_name FROM divisions WHERE division_id=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(449): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 04:39:31 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT division...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT division...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT division...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(148): CodeIgniter\Database\BaseConnection->query('SELECT division...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(449): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 04:39:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(148): CodeIgniter\Database\BaseConnection->query('SELECT division_name FROM divisions WHERE division_id=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(449): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 04:53:57 --> mysqli_sql_exception: Unknown column 'ti.scheme_id' in 'ON' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT ti....', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT ti....')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT ti....')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(403): CodeIgniter\Database\BaseConnection->query('\n    SELECT ti....')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 04:53:57 --> Unknown column 'ti.scheme_id' in 'ON'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(403): CodeIgniter\Database\BaseConnection->query('
+    SELECT ti.*, 
+           dv.division_name, 
+           d.district_name, 
+           dept.department_name, 
+           s.Sname AS SchemeName, 
+           go.govt_order_name
+    FROM tender_initiation ti
+    LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+    LEFT JOIN districts d ON d.district_id = ti.tender_district
+    LEFT JOIN departments dept ON dept.department_id = ti.department_id
+    LEFT JOIN scheme s ON s.Sid = ti.scheme_id
+    LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+    WHERE 1=1
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 05:04:43 --> syntax error, unexpected ')'
+in APPPATH/Controllers/ReportsController.php on line 385.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ReportsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ReportsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:14:44 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:14:44 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:15:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:15:47 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:19:08 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:19:08 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:21:24 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:21:24 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:25:15 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:25:15 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:37:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sname FR...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sname FR...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sname FR...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FR...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/tenderA...', Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(467): view('reports/tenderA...', Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-19 05:37:11 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Views/reports/tenderAnalytics.php(154): CodeIgniter\Database\BaseConnection->query('SELECT Sname FROM scheme WHERE Sid=')
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/tenderAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(467): view('reports/tenderAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 05:43:32 --> mysqli_sql_exception: Unknown column 'ti.scheme_id' in 'ON' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT ti....', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT ti....')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT ti....')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(403): CodeIgniter\Database\BaseConnection->query('\n    SELECT ti....')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 05:43:32 --> Unknown column 'ti.scheme_id' in 'ON'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(403): CodeIgniter\Database\BaseConnection->query('
+    SELECT ti.*, 
+          dv.division_name, 
+          d.district_name, 
+          dept.department_name, 
+          s.Sname AS SchemeName, 
+          go.govt_order_name
+    FROM tender_initiation ti
+    LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+    LEFT JOIN districts d ON d.district_id = ti.tender_district
+    LEFT JOIN departments dept ON dept.department_id = ti.department_id
+    LEFT JOIN scheme s ON s.Sid = ti.scheme_id
+    LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+    WHERE 1=1
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 08:59:28 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.work_type_main, work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN di...' at line 7 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT ti....', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT ti....')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT ti....')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(407): CodeIgniter\Database\BaseConnection->query('\n    SELECT ti....')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 08:59:28 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.work_type_main, work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN di...' at line 7
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(407): CodeIgniter\Database\BaseConnection->query('
+    SELECT ti.*, 
+          dv.division_name, 
+          d.district_name, 
+          dept.department_name, 
+          s.Sname AS SchemeName, 
+          go.govt_order_name, go_number, go_date,go_final_amount, go_package_number
+          wt.work_type_main, work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+    LEFT JOIN districts d ON d.district_id = ti.tender_district
+    LEFT JOIN departments dept ON dept.department_id = ti.department_id
+    LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+    LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+    LEFT JOIN work_type wt ON wt.work_type_id = ti.work_type_sub_cat_id
+    WHERE 1=1 AND tender_govt_id = \'108\'
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 09:00:40 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.work_type_main, wt.work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN...' at line 7 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT ti....', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT ti....')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT ti....')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(407): CodeIgniter\Database\BaseConnection->query('\n    SELECT ti....')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 09:00:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '.work_type_main, wt.work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN...' at line 7
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(407): CodeIgniter\Database\BaseConnection->query('
+    SELECT ti.*, 
+          dv.division_name, 
+          d.district_name, 
+          dept.department_name, 
+          s.Sname AS SchemeName, 
+          go.govt_order_name, go_number, go_date,go_final_amount, go_package_number
+          wt.work_type_main, wt.work_type_sub
+    FROM tender_initiation ti
+    LEFT JOIN divisions dv ON dv.division_id = ti.tender_division
+    LEFT JOIN districts d ON d.district_id = ti.tender_district
+    LEFT JOIN departments dept ON dept.department_id = ti.department_id
+    LEFT JOIN scheme s ON s.Sid = ti.SchemeName
+    LEFT JOIN govt_orders go ON go.govt_order_id = ti.tender_govt_id
+    LEFT JOIN work_type wt ON wt.work_type_id = ti.work_type_sub_cat_id
+    WHERE 1=1 AND tender_govt_id = \'108\'
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 12:24:45 --> syntax error, unexpected '<', expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/ReportsController.php on line 825.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ReportsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ReportsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 13:37:03 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 45.
+ 1 APPPATH/Views/reports/goAnalytics.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 45, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1145): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 14:05:05 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 45.
+ 1 APPPATH/Views/reports/goAnalytics.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 45, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1149): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:21:32 --> mysqli_sql_exception: Column 'department_id' in WHERE is ambiguous in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1082): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:21:32 --> Column 'department_id' in WHERE is ambiguous
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1082): CodeIgniter\Database\BaseConnection->query('
+        SELECT d.department_name AS DepName, 
+               ti.tender_boq_amount AS boq_amount, 
+               g.go_revised_amount AS rev_amt, 
+               g.go_date AS gdate, 
+               g.go_amount AS gamt, 
+               g.govt_order_name AS go_name, 
+               g.go_number AS go_num 
+        FROM govt_orders g
+        LEFT JOIN departments d ON g.department_id = d.department_id
+        LEFT JOIN tender_initiation ti ON g.govt_order_id = ti.tender_govt_id  
+        WHERE go_status IS NOT NULL AND department_id = \'2\'
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:26:16 --> mysqli_sql_exception: Unknown column 'g.go_status' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1101): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:26:16 --> Unknown column 'g.go_status' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1101): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM govt_orders WHERE g.go_status IS NOT NULL AND district_id = 17')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:28:06 --> mysqli_sql_exception: Unknown column 'district_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1102): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:28:06 --> Unknown column 'district_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1102): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM govt_orders WHERE go_status IS NOT NULL AND district_id = 17')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:29:01 --> mysqli_sql_exception: Unknown column 'g.district_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1102): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:29:01 --> Unknown column 'g.district_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1102): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS cnt FROM govt_orders g WHERE go_status IS NOT NULL AND g.district_id = 17')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:31:05 --> mysqli_sql_exception: Unknown column 'ti.district_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT COU...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT COU...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT COU...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1106): CodeIgniter\Database\BaseConnection->query('\n    SELECT COU...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:31:05 --> Unknown column 'ti.district_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1106): CodeIgniter\Database\BaseConnection->query('
+    SELECT COUNT(*) AS cnt 
+    FROM govt_orders g
+    LEFT JOIN tender_initiation ti ON g.govt_order_id = ti.tender_govt_id
+    WHERE go_status IS NOT NULL AND ti.district_id = 17
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:34:02 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT departme...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT departme...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT departme...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1120): CodeIgniter\Database\BaseConnection->query('SELECT departme...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:34:02 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1120): CodeIgniter\Database\BaseConnection->query('SELECT department_id FROM govt_orders WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND go_status = 1 GROUP BY department_id')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:35:30 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT departme...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT departme...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT departme...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1120): CodeIgniter\Database\BaseConnection->query('SELECT departme...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:35:30 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1120): CodeIgniter\Database\BaseConnection->query('SELECT department_id FROM govt_orders WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND go_status = 1 GROUP BY department_id')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 15:37:27 --> Argument 1 passed to CodeIgniter\Database\BaseConnection::query() must be of the type string, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php on line 1121
+in SYSTEMPATH/Database/BaseConnection.php on line 568.
+ 1 APPPATH/Controllers/ReportsController.php(1121): CodeIgniter\Database\BaseConnection->query(null)
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:38:27 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT DISTINCT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1129): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:38:27 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1129): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT department_id FROM govt_orders WHERE go_status IS NOT NULL AND g.department_id = \'1\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:41:30 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n              ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n              ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n              ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('\n              ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:41:30 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('
+                SELECT SUM(go_final_amount) AS finalAmt 
+                FROM govt_orders 
+                WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND department_id = 1 AND YEAR(go_date) = 2021
+            ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:42:26 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n              ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n              ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n              ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('\n              ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:42:26 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('
+                SELECT SUM(go_final_amount) AS finalAmt 
+                FROM govt_orders 
+                WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND g.department_id = 1 AND YEAR(go_date) = 2021
+            ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:44:35 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n              ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n              ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n              ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('\n              ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:44:35 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('
+                SELECT SUM(go_final_amount) AS finalAmt 
+                FROM govt_orders 
+                WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND department_id = 1 AND YEAR(go_date) = 2021
+            ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 15:45:49 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n              ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n              ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n              ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('\n              ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 15:45:49 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1138): CodeIgniter\Database\BaseConnection->query('
+                SELECT SUM(go_final_amount) AS finalAmt 
+                FROM govt_orders 
+                WHERE go_status IS NOT NULL AND g.department_id = \'1\' AND department_id = 1 AND YEAR(go_date) = 2021
+            ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:02:37 --> mysqli_sql_exception: Unknown column 'a.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(918): App\Models\ReportsModel->fetchData('govt_orders', '1=1 AND a.depar...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-19 17:02:37 --> Unknown column 'a.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `govt_orders`
+WHERE 1 = 1 AND `a`.`department_id` = 3 AND `a`.`go_date` >= "2025-05-21" AND `a`.`go_date` <= "2025-05-09"', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(918): App\Models\ReportsModel->fetchData('govt_orders', '1=1 AND a.department_id = 3 AND a.go_date >= "2025-05-21" AND a.go_date <= "2025-05-09"')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:05:11 --> mysqli_sql_exception: Unknown column 'a.govt_order_id' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT COU...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT COU...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT COU...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(915): CodeIgniter\Database\BaseConnection->query('\n    SELECT COU...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:05:11 --> Unknown column 'a.govt_order_id' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(915): CodeIgniter\Database\BaseConnection->query('
+    SELECT COUNT(a.govt_order_id) AS gocount, b.department_name 
+    FROM govt_orders g 
+    JOIN departments d ON g.department_id = d.department_id 
+    WHERE 1=1 AND d.department_id = 3 AND d.go_date >= "2025-05-21" AND d.go_date <= "2025-05-09" 
+    GROUP BY g.department_id
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:10:04 --> mysqli_sql_exception: Unknown column 'a.govt_order_id' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT COU...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT COU...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT COU...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(915): CodeIgniter\Database\BaseConnection->query('\n    SELECT COU...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:10:04 --> Unknown column 'a.govt_order_id' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(915): CodeIgniter\Database\BaseConnection->query('
+    SELECT COUNT(a.govt_order_id) AS gocount, b.department_name 
+    FROM govt_orders g 
+    JOIN departments d ON g.department_id = d.department_id 
+    WHERE 1=1 AND d.department_id = 3 AND d.go_date >= "2025-05-21" AND d.go_date <= "2025-05-09" 
+    GROUP BY g.department_id
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:12:40 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND YEAR(go_date) =' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT SUM...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT SUM...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT SUM...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1157): CodeIgniter\Database\BaseConnection->query('\n    SELECT SUM...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:12:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND YEAR(go_date) =' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1157): CodeIgniter\Database\BaseConnection->query('
+    SELECT SUM(go_final_amount) AS finalAmt 
+    FROM govt_orders 
+    WHERE go_status IS NOT NULL AND g.department_id = \'3\' AND g.go_date >= \'2025-05-21\' AND g.go_date <= \'2025-05-09\' AND department_id =  AND YEAR(go_date) = 
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:14:36 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND YEAR(go_date) =' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT SUM...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT SUM...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT SUM...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1157): CodeIgniter\Database\BaseConnection->query('\n    SELECT SUM...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:14:36 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND YEAR(go_date) =' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1157): CodeIgniter\Database\BaseConnection->query('
+    SELECT SUM(go_final_amount) AS finalAmt 
+    FROM govt_orders 
+    WHERE go_status IS NOT NULL AND g.department_id = \'3\' AND g.go_date >= \'2025-05-21\' AND g.go_date <= \'2025-05-09\' AND department_id =  AND YEAR(go_date) = 
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:18:03 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT DISTINCT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1137): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:18:03 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1137): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT department_id FROM govt_orders WHERE ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:26:12 --> mysqli_sql_exception: Unknown column 'g.go_status' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT DISTINCT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1133): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:26:12 --> Unknown column 'g.go_status' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1133): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT department_id FROM govt_orders WHERE g.go_status IS NOT NULL AND g.department_id = \'3\' AND g.go_date >= \'2025-05-21\' AND g.go_date <= \'2025-05-09\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:29:47 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT DISTINCT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1135): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:29:47 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1135): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT department_id FROM govt_orders WHERE 1=1 AND g.department_id = \'3\' AND g.go_date >= \'2025-05-21\' AND g.go_date <= \'2025-05-09\'')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-19 17:33:32 --> mysqli_sql_exception: Unknown column 'g.department_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1172): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-19 17:33:32 --> Unknown column 'g.department_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1172): CodeIgniter\Database\BaseConnection->query('
+        SELECT COUNT(a.govt_order_id) AS gocount, b.department_name 
+        FROM govt_orders a 
+        JOIN departments b ON a.department_id = b.department_id 
+        WHERE 1=1 AND g.department_id = \'3\' AND g.go_date >= \'2025-05-21\' AND g.go_date <= \'2025-05-09\'
+        GROUP BY a.department_id
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 17:44:04 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getCompiledWhere()
+in APPPATH/Controllers/ReportsController.php on line 1076.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 18:04:08 --> Invalid argument supplied for foreach()
+in APPPATH/Controllers/ReportsController.php on line 1160.
+ 1 APPPATH/Controllers/ReportsController.php(1160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Controllers/ReportsController.php', 1160, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 18:04:53 --> Invalid argument supplied for foreach()
+in APPPATH/Controllers/ReportsController.php on line 1160.
+ 1 APPPATH/Controllers/ReportsController.php(1160): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Controllers/ReportsController.php', 1160, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-19 18:05:36 --> Invalid argument supplied for foreach()
+in APPPATH/Controllers/ReportsController.php on line 1148.
+ 1 APPPATH/Controllers/ReportsController.php(1148): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Controllers/ReportsController.php', 1148, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

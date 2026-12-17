@@ -1,0 +1,31 @@
+CRITICAL - 2023-07-08 09:55:15 --> Argument 1 passed to getIndianCurrency() must be of the type float, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/tenderDatesChange.php on line 86
+in APPPATH/Helpers/tender_helper.php on line 2.
+ 1 APPPATH/Views/tender/tenderDatesChange.php(86): getIndianCurrency(null)
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/tenderDatesChange.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/tenderDatesChange', [], true)
+ 5 APPPATH/Controllers/TendersController.php(2402): view('tender/tenderDatesChange', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->tenderDatesChange()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-08 09:57:30 --> Argument 1 passed to getIndianCurrency() must be of the type float, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/tenderDatesChange.php on line 86
+in APPPATH/Helpers/tender_helper.php on line 2.
+ 1 APPPATH/Views/tender/tenderDatesChange.php(86): getIndianCurrency(null)
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/tenderDatesChange.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/tenderDatesChange', [], true)
+ 5 APPPATH/Controllers/TendersController.php(2402): view('tender/tenderDatesChange', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->tenderDatesChange()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-08 10:23:56 --> syntax error, unexpected '}', expecting end of file
+in APPPATH/Views/tender/tenderDatesChange.php on line 161.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/tenderDatesChange', [], true)
+ 3 APPPATH/Controllers/TendersController.php(2402): view('tender/tenderDatesChange', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->tenderDatesChange()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

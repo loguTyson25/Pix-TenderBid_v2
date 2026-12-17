@@ -1,0 +1,88 @@
+CRITICAL - 2025-08-29 05:29:45 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 1646.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 10:10:06 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 1646.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 10:22:26 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 1639.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 10:38:55 --> Call to a member function isValid() on array
+in APPPATH/Controllers/ContractorsController.php on line 1606.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 12:23:25 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 1646.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 12:25:28 --> Object of class CodeIgniter\Session\Session could not be converted to string
+in APPPATH/Controllers/ContractorsController.php on line 1401.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 12:30:20 --> Object of class CodeIgniter\Session\Session could not be converted to string
+in APPPATH/Controllers/ContractorsController.php on line 1402.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 12:33:23 --> Object of class CodeIgniter\Session\Session could not be converted to string
+in APPPATH/Controllers/ContractorsController.php on line 1408.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:00:07 --> syntax error, unexpected ''tender_id'' (T_CONSTANT_ENCAPSED_STRING), expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 2198.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:03:02 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 2091.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:06:18 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 2094.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:11:41 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 2094.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:51:16 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 2094.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-29 15:57:21 --> Object of class CodeIgniter\Session\Session could not be converted to string
+in APPPATH/Controllers/ContractorsController.php on line 2038.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,62 @@
+CRITICAL - 2023-07-15 06:03:35 --> syntax error, unexpected 'else' (T_ELSE)
+in APPPATH/Helpers/tender_helper.php on line 26.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/TendersController.php(21): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\TendersController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-15 06:03:38 --> syntax error, unexpected 'else' (T_ELSE)
+in APPPATH/Helpers/tender_helper.php on line 26.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/TendersController.php(21): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\TendersController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-15 17:33:08 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 181.
+ 1 APPPATH/Views/settings/home.php(181): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 181, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-15 17:45:15 --> Object of class stdClass could not be converted to string
+in SYSTEMPATH/Database/Query.php on line 335.
+ 1 SYSTEMPATH/Database/Query.php(335): strtr('UPDATE `work_type` SET `work_type_main_id` = :work_type_main_id:, `work_type_main` = :work_type_main:
+WHERE `work_type_id` = :work_type_id:', [...])
+ 2 SYSTEMPATH/Database/Query.php(310): CodeIgniter\Database\Query->matchNamedBinds('UPDATE `work_type` SET `work_type_main_id` = :work_type_main_id:, `work_type_main` = :work_type_main:
+WHERE `work_type_id` = :work_type_id:', [...])
+ 3 SYSTEMPATH/Database/Query.php(159): CodeIgniter\Database\Query->compileBinds()
+ 4 SYSTEMPATH/Database/BaseConnection.php(605): CodeIgniter\Database\Query->getQuery()
+ 5 SYSTEMPATH/Database/BaseBuilder.php(2462): CodeIgniter\Database\BaseConnection->query('UPDATE `work_type` SET `work_type_main_id` = :work_type_main_id:, `work_type_main` = :work_type_main:
+WHERE `work_type_id` = :work_type_id:', [...], false)
+ 6 APPPATH/Controllers/Settings.php(105): CodeIgniter\Database\BaseBuilder->update()
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->updatesubworktype()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-15 17:47:58 --> syntax error, unexpected ';', expecting ']'
+in APPPATH/Controllers/Settings.php on line 99.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/Settings.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Settings')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Settings')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Settings')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\Settings', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-15 19:29:15 --> syntax error, unexpected end of file
+in APPPATH/Controllers/TendersController.php on line 3326.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/TendersController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TendersController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TendersController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\TendersController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\TendersController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

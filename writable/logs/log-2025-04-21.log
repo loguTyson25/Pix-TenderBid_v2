@@ -1,0 +1,419 @@
+CRITICAL - 2025-04-21 08:58:40 --> Call to a member function query() on null
+in APPPATH/Controllers/ContractorsController.php on line 87.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 09:00:36 --> Use of undefined constant contractor_summary - assumed 'contractor_summary' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/contractors/home.php on line 230.
+ 1 APPPATH/Views/contractors/home.php(230): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant contractor_summary - assumed \'contractor_summary\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/contractors/home.php', 230, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(141): view('contractors/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-21 09:08:37 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated
+    FROM
+        contractors' at line 27 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT\n   ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT\n   ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT\n   ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('\n    SELECT\n   ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-04-21 09:08:37 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated
+    FROM
+        contractors' at line 27
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('
+    SELECT
+        d.division_name AS division_name,
+        ds.district_name AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS approved_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.reneval_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) AS renewal_due_6_month,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END) AS renewal_due_3_month,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+    FROM
+        contractors c
+    LEFT JOIN divisions d ON c.contractor_division = d.division_id
+    LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+    GROUP BY
+        d.division_name, ds.district_name
+ UNION ALL 
+    SELECT
+        \'All Divisions\' AS division_name,
+        \'All Districts\' AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN contractor_status = 1 AND approved_status = 1 THEN 1 ELSE 0 END) As approved_status,
+        SUM(CASE WHEN contractor_status = 0 AND reneval_status = 1 THEN 1 ELSE 0 END)  As waiting_status,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) As sixmonth,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END)  As threemonth,
+        SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END) As blocked,
+        SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END) As terminated
+    FROM
+        contractors
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-21 09:13:21 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT\n   ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT\n   ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT\n   ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('\n    SELECT\n   ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-04-21 09:13:21 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('
+    SELECT
+        d.division_name AS division_name,
+        ds.district_name AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS approved_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.reneval_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) AS renewal_due_6_month,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END) AS renewal_due_3_month,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+    FROM
+        contractors c
+    LEFT JOIN divisions d ON c.contractor_division = d.division_id
+    LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+    GROUP BY
+        d.division_name, ds.district_name
+ UNION ALL 
+    SELECT
+        \'All Divisions\' AS division_name,
+        \'All Districts\' AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN contractor_status = 1 AND approved_status = 1 THEN 1 ELSE 0 END) As approved_status,
+        SUM(CASE WHEN contractor_status = 0 AND reneval_status = 1 THEN 1 ELSE 0 END)  As waiting_status,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) As sixmonth,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END)  As threemonth,
+        SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END) As blocked,
+        SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END) As terminated,
+    FROM
+        contractors
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-21 09:13:23 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT\n   ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT\n   ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT\n   ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('\n    SELECT\n   ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-04-21 09:13:23 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('
+    SELECT
+        d.division_name AS division_name,
+        ds.district_name AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS approved_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.reneval_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) AS renewal_due_6_month,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END) AS renewal_due_3_month,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+    FROM
+        contractors c
+    LEFT JOIN divisions d ON c.contractor_division = d.division_id
+    LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+    GROUP BY
+        d.division_name, ds.district_name
+ UNION ALL 
+    SELECT
+        \'All Divisions\' AS division_name,
+        \'All Districts\' AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN contractor_status = 1 AND approved_status = 1 THEN 1 ELSE 0 END) As approved_status,
+        SUM(CASE WHEN contractor_status = 0 AND reneval_status = 1 THEN 1 ELSE 0 END)  As waiting_status,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) As sixmonth,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END)  As threemonth,
+        SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END) As blocked,
+        SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END) As terminated,
+    FROM
+        contractors
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-21 09:13:25 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT\n   ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT\n   ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT\n   ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('\n    SELECT\n   ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-04-21 09:13:25 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('
+    SELECT
+        d.division_name AS division_name,
+        ds.district_name AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS approved_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.reneval_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) AS renewal_due_6_month,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END) AS renewal_due_3_month,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+    FROM
+        contractors c
+    LEFT JOIN divisions d ON c.contractor_division = d.division_id
+    LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+    GROUP BY
+        d.division_name, ds.district_name
+ UNION ALL 
+    SELECT
+        \'All Divisions\' AS division_name,
+        \'All Districts\' AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN contractor_status = 1 AND approved_status = 1 THEN 1 ELSE 0 END) As approved_status,
+        SUM(CASE WHEN contractor_status = 0 AND reneval_status = 1 THEN 1 ELSE 0 END)  As waiting_status,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) As sixmonth,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END)  As threemonth,
+        SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END) As blocked,
+        SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END) As terminated,
+    FROM
+        contractors
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-21 09:13:27 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n    SELECT\n   ...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n    SELECT\n   ...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n    SELECT\n   ...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('\n    SELECT\n   ...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-04-21 09:13:27 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'terminated,
+    FROM
+        contractors' at line 27
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(88): CodeIgniter\Database\BaseConnection->query('
+    SELECT
+        d.division_name AS division_name,
+        ds.district_name AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS approved_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.reneval_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) AS renewal_due_6_month,
+        SUM(CASE WHEN c.valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END) AS renewal_due_3_month,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+        SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+    FROM
+        contractors c
+    LEFT JOIN divisions d ON c.contractor_division = d.division_id
+    LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+    GROUP BY
+        d.division_name, ds.district_name
+ UNION ALL 
+    SELECT
+        \'All Divisions\' AS division_name,
+        \'All Districts\' AS district_name,
+        COUNT(*) AS total_contractors,
+        SUM(CASE WHEN contractor_status = 1 AND approved_status = 1 THEN 1 ELSE 0 END) As approved_status,
+        SUM(CASE WHEN contractor_status = 0 AND reneval_status = 1 THEN 1 ELSE 0 END)  As waiting_status,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END) As sixmonth,
+        SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END)  As threemonth,
+        SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END) As blocked,
+        SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END) As terminated,
+    FROM
+        contractors
+')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 09:13:47 --> Call to a member function query() on null
+in APPPATH/Controllers/ContractorsController.php on line 87.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:17:52 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:17:59 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:18:19 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:18:21 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:19:17 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:19:22 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:19:36 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:20:40 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:21:14 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:21:33 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:22:02 --> syntax error, unexpected '->' (T_OBJECT_OPERATOR), expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:24:14 --> Call to a member function getOrConditionContractors() on null
+in APPPATH/Controllers/ContractorsController.php on line 218.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 10:28:24 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/controctorApproval.php on line 215.
+ 1 APPPATH/Views/contractors/controctorApproval.php(215): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/controctorApproval.php', 215, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/controctorApproval.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/controctorApproval', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(273): view('contractors/controctorApproval', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-21 12:07:06 --> syntax error, unexpected '<'
+in APPPATH/Views/contractors/edit.php on line 442.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(2637): view('contractors/edit', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('518')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,119 @@
+CRITICAL - 2023-05-22 04:39:51 --> syntax error, unexpected '$sliced8' (T_VARIABLE)
+in APPPATH/Views/tender/createGO.php on line 132.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/createGO', [], true)
+ 3 APPPATH/Controllers/TendersController.php(124): view('tender/createGO', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->createGO()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-22 05:35:42 --> Invalid file: "datesTender.php"
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('datesTender.php')
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('datesTender', [], true)
+ 3 APPPATH/Views/tender/createGO.php(116): view('datesTender')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/createGO.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/createGO', [], true)
+ 7 APPPATH/Controllers/TendersController.php(124): view('tender/createGO', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->createGO()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-22 07:09:20 --> syntax error, unexpected '<'
+in APPPATH/Helpers/tender_helper.php on line 901.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/TendersController.php(20): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\TendersController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-22 07:39:09 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND department_id =1 AND reference_type = 'createGO' AND document_type = 'boq'' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(378): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/editGO.php(134): getGOAttachment('32', '1', 1)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(466): view('tender/editGO', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->editGO('32')
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2023-05-22 07:39:09 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND department_id =1 AND reference_type = 'createGO' AND document_type = 'boq'' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(378): CodeIgniter\Database\BaseConnection->query('select * from tender_documents where govt_order_id= AND department_id =1 AND reference_type = \'createGO\' AND document_type = \'boq\'')
+ 2 APPPATH/Views/tender/editGO.php(134): getGOAttachment('32', '1', 1)
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/editGO.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', [], true)
+ 6 APPPATH/Controllers/TendersController.php(466): view('tender/editGO', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editGO('32')
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-22 07:40:15 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND department_id =1 AND reference_type = 'createGO' AND document_type = 'boq'' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(378): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/editGO.php(134): getGOAttachment('32', '1', 1)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(466): view('tender/editGO', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->editGO('32')
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2023-05-22 07:40:15 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'AND department_id =1 AND reference_type = 'createGO' AND document_type = 'boq'' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(378): CodeIgniter\Database\BaseConnection->query('select * from tender_documents where govt_order_id= AND department_id =1 AND reference_type = \'createGO\' AND document_type = \'boq\'')
+ 2 APPPATH/Views/tender/editGO.php(134): getGOAttachment('32', '1', 1)
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/editGO.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editGO', [], true)
+ 6 APPPATH/Controllers/TendersController.php(466): view('tender/editGO', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editGO('32')
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-22 12:06:07 --> syntax error, unexpected '}'
+in APPPATH/Helpers/tender_helper.php on line 1045.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-22 14:12:23 --> syntax error, unexpected 'public' (T_PUBLIC), expecting end of file
+in APPPATH/Helpers/tender_helper.php on line 1049.
+ 1 APPPATH/Controllers/Auth.php(22): helper([...])
+ 2 APPPATH/Controllers/TendersController.php(21): App\Controllers\Auth->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\TendersController->__construct()
+ 4 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-05-22 15:46:29 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('Select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('Select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('Select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2299): CodeIgniter\Database\BaseConnection->query('Select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->editDate('')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-05-22 15:46:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(2299): CodeIgniter\Database\BaseConnection->query('Select * from tender_initiation where tender_initiation_id=')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editDate('ROOTPATH/public')
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,1511 @@
+ERROR - 2025-05-13 05:05:27 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-13 05:05:27 --> 
+ERROR - 2025-05-13 05:05:27 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Tue, 13 May 2025 05:05:19 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;notifications@pixoustech.com&gt;
+Return-Path: &lt;notifications@pixoustech.com&gt;
+Reply-To: &lt;notifications@pixoustech.com&gt;
+User-Agent: CodeIgniter
+X-Sender: notifications@pixoustech.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6822d30f8976a6.34721428@pixoustech.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_6822d30f897866.64484599&quot;
+</pre>
+ERROR - 2025-05-13 05:06:10 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-13 05:06:10 --> 
+ERROR - 2025-05-13 05:06:10 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Tue, 13 May 2025 05:05:58 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;notifications@pixoustech.com&gt;
+Return-Path: &lt;notifications@pixoustech.com&gt;
+Reply-To: &lt;notifications@pixoustech.com&gt;
+User-Agent: CodeIgniter
+X-Sender: notifications@pixoustech.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6822d336301db9.75534938@pixoustech.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_6822d336301f71.23627593&quot;
+</pre>
+CRITICAL - 2025-05-13 05:24:16 --> The route for "ContractorsApproval/" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('ContractorsApproval/')
+ 2 APPPATH/Controllers/ContractorsController.php(3925): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('590')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:29:56 --> The route for "contractors/controctorApproval" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('contractors/controctorApproval')
+ 2 APPPATH/Controllers/ContractorsController.php(3926): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('578')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:30:15 --> The route for "contractors/controctorApproval" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('contractors/controctorApproval')
+ 2 APPPATH/Controllers/ContractorsController.php(3926): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('565')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:31:47 --> The route for "ContractorsApproval/" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('ContractorsApproval/')
+ 2 APPPATH/Controllers/ContractorsController.php(3926): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('578')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:40:15 --> The route for "contractorView/" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('contractorView/')
+ 2 APPPATH/Controllers/ContractorsController.php(3927): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('590')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:41:03 --> The route for "contractorView" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('contractorView')
+ 2 APPPATH/Controllers/ContractorsController.php(3927): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('590')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:43:33 --> The route for "contractorView" cannot be found.
+in SYSTEMPATH/HTTP/RedirectResponse.php on line 60.
+ 1 SYSTEMPATH/HTTP/RedirectResponse.php(60): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidRedirectRoute('contractorView')
+ 2 APPPATH/Controllers/ContractorsController.php(3927): CodeIgniter\HTTP\RedirectResponse->route(false)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('582')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 05:53:15 --> Call to a member function findAll() on null
+in APPPATH/Controllers/ContractorsController.php on line 3669.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('590')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:26:01 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:26:01 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:28:23 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:28:23 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:33:25 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:33:25 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:33:52 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:33:52 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(4999): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:35:06 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(5000): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:35:06 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(5000): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 06:40:23 --> mysqli_sql_exception: Column 'valid_to' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `co...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `co...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `co...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `co...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(5000): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-13 06:40:23 --> Column 'valid_to' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `contractor_history` (`contractor_id`, `valid_to`, `statusname`, `approval_reason`, `approved_at`, `approved_by`, `approved_by_name`, `ip_address`) VALUES (:contractor_id:, :valid_to:, :statusname:, :approval_reason:, :approved_at:, :approved_by:, :approved_by_name:, :ip_address:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/ContractorsController.php(5000): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->RestoreContractor()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:54:31 --> Call to a member function getGet() on null
+in APPPATH/Views/contractors/edit.php on line 137.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3568): view('contractors/edit', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('435')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 06:54:41 --> Call to a member function getGet() on null
+in APPPATH/Views/contractors/edit.php on line 137.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3568): view('contractors/edit', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('590')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 07:55:45 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 53.
+ 1 APPPATH/Views/settings/home.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 53, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 08:50:56 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 53.
+ 1 APPPATH/Views/settings/home.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 53, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 09:01:39 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 53.
+ 1 APPPATH/Views/settings/home.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 53, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:05:34 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:05:34 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:06:28 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:06:28 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:06:31 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:06:31 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:06:34 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:06:34 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:13:38 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:13:38 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:14:50 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:14:50 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:18:01 --> mysqli_sql_exception: Table 'etendertahdco_tips.work_type_main_category' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(32): App\Models\ReportsModel->fetchData('work_type_main_...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:18:01 --> Table 'etendertahdco_tips.work_type_main_category' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `work_type_main_category`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(32): App\Models\ReportsModel->fetchData('work_type_main_category')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 09:20:37 --> mysqli_sql_exception: Table 'etendertahdco_tips.work_type_main_category' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(32): App\Models\ReportsModel->fetchData('work_type_main_...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-13 09:20:37 --> Table 'etendertahdco_tips.work_type_main_category' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `work_type_main_category`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(32): App\Models\ReportsModel->fetchData('work_type_main_category')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:05:46 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(221): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:07:35 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(221): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:08:31 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(221): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:34:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:34:21 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:35:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:36:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:37:01 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:37:15 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:38:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:39:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:39:45 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:40:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:41:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:42:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:43:01 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:44:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(222): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:55:29 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:55:31 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:55:48 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:55:57 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:56:00 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:56:02 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 209.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:56:44 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:57:02 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:57:58 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:58:01 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:58:01 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:58:02 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:58:03 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:58:12 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 207.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 10:59:02 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 207.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:00:03 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 207.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:01:02 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 207.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:01:54 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:02:01 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:02:35 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:03:01 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 206.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:07:00 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(247): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:07:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(247): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:08:01 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(247): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:09:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:10:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:11:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:12:01 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:13:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:14:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:15:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:16:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:17:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:18:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:19:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:20:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:21:03 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:22:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:23:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:24:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:25:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:25:56 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:26:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:26:18 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:27:01 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:28:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:29:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:30:04 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:31:02 --> Updates are not allowed unless they contain a "where" or "like" clause.
+in SYSTEMPATH/Model.php on line 390.
+ 1 SYSTEMPATH/BaseModel.php(943): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH/Model.php(755): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH/Controllers/apiTenderAwardController.php(224): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:32:54 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 380.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:33:42 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 380.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:33:46 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 380.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:34:48 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:34:49 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:35:36 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:35:51 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 11:36:48 --> Call to a member function table() on null
+in APPPATH/Controllers/apiTenderAwardController.php on line 291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->contractorReminders()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 12:08:55 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorHome.php on line 272.
+ 1 APPPATH/Views/contractors/contractorHome.php(272): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorHome.php', 272, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(229): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 12:09:20 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorHome.php on line 272.
+ 1 APPPATH/Views/contractors/contractorHome.php(272): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorHome.php', 272, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(229): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 12:22:18 --> syntax error, unexpected '?>'
+in APPPATH/Views/contractors/contractorHome.php on line 46.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(229): view('contractors/contractorHome', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:22:12 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Views/contractors/contractorHome.php on line 101.
+ 1 APPPATH/Views/contractors/contractorHome.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Views/contractors/contractorHome.php', 101, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(544): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 13:23:07 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from c...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from c...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from c...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(4244): CodeIgniter\Database\BaseConnection->query('select * from c...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->assigned()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-13 13:23:07 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(4244): CodeIgniter\Database\BaseConnection->query('select * from contractors_tenders where contractor_id=')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->assigned()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:24:43 --> Call to a member function get() on null
+in APPPATH/Views/contractors/contractorsView.php on line 148.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3511): view('contractors/contractorsView', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('595')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:25:20 --> Call to a member function get() on null
+in APPPATH/Views/contractors/contractorsView.php on line 148.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3511): view('contractors/contractorsView', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('595')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:25:56 --> Call to a member function get() on null
+in APPPATH/Views/contractors/contractorsView.php on line 148.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3511): view('contractors/contractorsView', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('595')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:29:08 --> Can't use method return value in write context
+in APPPATH/Views/contractors/contractorsView.php on line 150.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-13 13:33:11 --> Call to a member function get() on null
+in APPPATH/Views/contractors/contractorsView.php on line 149.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(3511): view('contractors/contractorsView', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('595')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:35:37 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Views/contractors/contractorHome.php on line 101.
+ 1 APPPATH/Views/contractors/contractorHome.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Views/contractors/contractorHome.php', 101, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(544): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 13:37:38 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Views/contractors/contractorHome.php on line 101.
+ 1 APPPATH/Views/contractors/contractorHome.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Views/contractors/contractorHome.php', 101, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(544): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 14:54:30 --> Cannot use object of type stdClass as array
+in APPPATH/Views/tender/initiate.php on line 21.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 4 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:15 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 51.
+ 1 APPPATH/Controllers/ContractorsController.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 51, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:51 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 51.
+ 1 APPPATH/Controllers/ContractorsController.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 51, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:56 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:56 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:56 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:57 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:57 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:58 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:58 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:58 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:58 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:59 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:25:59 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:01 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:02 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:02 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:02 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:03 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:03 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:03 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:04 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:04 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:04 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:04 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:05 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:05 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:05 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:06 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:06 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:06 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 52.
+ 1 APPPATH/Controllers/ContractorsController.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 52, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:26:59 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 53.
+ 1 APPPATH/Controllers/ContractorsController.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 53, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:35:28 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 55.
+ 1 APPPATH/Controllers/ContractorsController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 55, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:35:31 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 55.
+ 1 APPPATH/Controllers/ContractorsController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 55, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:38:21 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 55.
+ 1 APPPATH/Controllers/ContractorsController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 55, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:38:30 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 55.
+ 1 APPPATH/Controllers/ContractorsController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 55, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:38:33 --> Illegal string offset 'contractor_company_division'
+in APPPATH/Controllers/ContractorsController.php on line 55.
+ 1 APPPATH/Controllers/ContractorsController.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'contractor_company_division\'', 'APPPATH/Controllers/ContractorsController.php', 55, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:47:34 --> Call to a member function orderBy() on array
+in APPPATH/Controllers/ContractorsController.php on line 128.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:49:01 --> Call to a member function countAllResults() on array
+in APPPATH/Controllers/ContractorsController.php on line 130.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-13 18:50:26 --> mysqli_sql_exception: Unknown column 'division_id' in 'WHERE' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(130): CodeIgniter\BaseModel->findAll()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-05-13 18:50:26 --> Unknown column 'division_id' in 'WHERE'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `contractors`
+WHERE `division_id` IS NULL', [], false)
+ 2 SYSTEMPATH/Model.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH/Controllers/ContractorsController.php(130): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:51:21 --> Call to a member function where() on array
+in APPPATH/Controllers/ContractorsController.php on line 140.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:52:11 --> Call to a member function where() on array
+in APPPATH/Controllers/ContractorsController.php on line 140.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 18:52:36 --> Call to a member function where() on array
+in APPPATH/Controllers/ContractorsController.php on line 140.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-13 19:01:31 --> Call to a member function orderBy() on null
+in APPPATH/Controllers/ContractorsController.php on line 128.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

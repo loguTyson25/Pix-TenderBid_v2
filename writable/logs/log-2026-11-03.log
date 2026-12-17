@@ -1,0 +1,16 @@
+CRITICAL - 2026-11-03 08:53:44 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH\CodeIgniter.php on line 226.
+ 1 SYSTEMPATH\CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+ 2 SYSTEMPATH\CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH\index.php(61): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2026-11-03 08:53:44 --> Uncaught Error: Class "Locale" not found in D:\xampp\htdocs\etender.pixoustech.com\system\I18n\TimeTrait.php:74
+Stack trace:
+#0 D:\xampp\htdocs\etender.pixoustech.com\system\I18n\TimeTrait.php(115): CodeIgniter\I18n\Time->__construct(NULL, NULL, NULL)
+#1 D:\xampp\htdocs\etender.pixoustech.com\system\HTTP\ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 D:\xampp\htdocs\etender.pixoustech.com\system\HTTP\ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 D:\xampp\htdocs\etender.pixoustech.com\system\Debug\Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\FrameworkException))
+#5 {main}
+  thrown
+in SYSTEMPATH\I18n\TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

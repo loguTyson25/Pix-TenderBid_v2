@@ -1,0 +1,572 @@
+ERROR - 2025-05-20 07:16:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE 1=1 AND contractor_status = '1' AND contractor_district = '12' AND cont...' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT * FROM c...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1978): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-20 07:16:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE 1=1 AND contractor_status = '1' AND contractor_district = '12' AND cont...' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(1978): CodeIgniter\Database\BaseConnection->query('SELECT * FROM contractors WHERE WHERE 1=1 AND contractor_status = \'1\' AND contractor_district = \'12\' AND contractor_division = \'2\' ORDER BY contractor_id DESC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-20 07:24:37 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '1=1 AND contractor_status = '1' AND contractor_district = '12' AND contractor...' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(2004): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-20 07:24:37 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '1=1 AND contractor_status = '1' AND contractor_district = '12' AND contractor...' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(2004): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) as rowCount FROM contractors 1=1 AND contractor_status = \'1\' AND contractor_district = \'12\' AND contractor_division = \'2\' AND contractor_district = 12')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-20 07:26:56 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '1=1 AND contractor_status = '1' AND contractor_district = '12' AND contractor...' at line 8 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n            SE...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n            SE...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n            SE...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(2033): CodeIgniter\Database\BaseConnection->query('\n            SE...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-20 07:26:56 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '1=1 AND contractor_status = '1' AND contractor_district = '12' AND contractor...' at line 8
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ReportsController.php(2033): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                d.district_name,
+                c.contractor_district,
+                YEAR(c.contractor_created_at) AS year,
+                COUNT(c.contractor_id) AS total_contractors
+            FROM contractors c
+            JOIN districts d ON d.district_id = c.contractor_district
+            1=1 AND contractor_status = \'1\' AND contractor_district = \'12\' AND contractor_division = \'2\'
+            GROUP BY c.contractor_district, YEAR(c.contractor_created_at)
+            ORDER BY year ASC
+        ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 07:35:10 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/contractorAnalytics.php on line 205.
+ 1 APPPATH/Views/reports/contractorAnalytics.php(205): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/contractorAnalytics.php', 205, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/contractorAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/contractorAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(2081): view('reports/contractorAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:45:24 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/ReportsController.php on line 1947.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/ReportsController.php', 1947, [...])
+ 2 APPPATH/Controllers/ReportsController.php(1947): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:47:11 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/ReportsController.php on line 1947.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/ReportsController.php', 1947, [...])
+ 2 APPPATH/Controllers/ReportsController.php(1947): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 09:47:12 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/ReportsController.php on line 1947.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/ReportsController.php', 1947, [...])
+ 2 APPPATH/Controllers/ReportsController.php(1947): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->contractorAnalytics()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:21:43 --> syntax error, unexpected '}', expecting end of file
+in APPPATH/Models/ReportsModel.php on line 100.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Models/ReportsModel.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\ReportsModel')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\ReportsModel')
+ 4 APPPATH/Controllers/ReportsController.php(19): spl_autoload_call('App\\Models\\ReportsModel')
+ 5 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 6 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:22:07 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 223.
+ 1 APPPATH/Views/reports/goAnalytics.php(223): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 223, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1182): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:28:43 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 223.
+ 1 APPPATH/Views/reports/goAnalytics.php(223): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 223, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1167): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:30:37 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 223.
+ 1 APPPATH/Views/reports/goAnalytics.php(223): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 223, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1167): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:34:32 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 228.
+ 1 APPPATH/Views/reports/goAnalytics.php(228): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 228, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1167): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:39:51 --> Cannot use object of type stdClass as array
+in APPPATH/Views/reports/goAnalytics.php on line 39.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 4 APPPATH/Controllers/ReportsController.php(1167): view('reports/goAnalytics', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:52:04 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 14:57:19 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:00:57 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:02:36 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:03:41 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:05:56 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:08:17 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:09:43 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1172.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:13:22 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1173.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-20 15:13:57 --> mysqli_sql_exception: Table 'etendertahdco_tips.department' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from d...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from d...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from d...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(658): CodeIgniter\Database\BaseConnection->query('select * from d...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/goAnalytics.php(26): populateDropdownAnalytics('department', 'department_id', 'department_name', '', '', NULL)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/goAnaly...', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1167): view('reports/goAnaly...', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2025-05-20 15:13:57 --> Table 'etendertahdco_tips.department' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(658): CodeIgniter\Database\BaseConnection->query('select * from department')
+ 2 APPPATH/Views/reports/goAnalytics.php(26): populateDropdownAnalytics('department', 'department_id', 'department_name', 'ROOTPATH/public', 'ROOTPATH/public', null)
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 6 APPPATH/Controllers/ReportsController.php(1167): view('reports/goAnalytics', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:15:52 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1173.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:17:41 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1173.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:27:14 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1104.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:28:25 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1098): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:30:03 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1098): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:30:35 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1098): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:31:20 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1098): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:36:26 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 26.
+ 1 APPPATH/Views/reports/goAnalytics.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 26, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1096): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:42:34 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1102.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:43:36 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1102.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:44:51 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1102.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:46:50 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1102.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:49:06 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1102.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:52:29 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1094): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:53:38 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1092.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:56:18 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1094): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:56:46 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1094): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:57:35 --> Invalid argument supplied for foreach()
+in APPPATH/Views/reports/goAnalytics.php on line 28.
+ 1 APPPATH/Views/reports/goAnalytics.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/reports/goAnalytics.php', 28, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 5 APPPATH/Controllers/ReportsController.php(1094): view('reports/goAnalytics', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:58:26 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1100.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-20 15:58:48 --> mysqli_sql_exception: Table 'etendertahdco_tips.department' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from d...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from d...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from d...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(658): CodeIgniter\Database\BaseConnection->query('select * from d...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/goAnalytics.php(26): populateDropdownAnalytics('department', 'department_id', 'department_name', '', 'department', '')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/goAnaly...', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(1094): view('reports/goAnaly...', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2025-05-20 15:58:48 --> Table 'etendertahdco_tips.department' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(658): CodeIgniter\Database\BaseConnection->query('select * from department')
+ 2 APPPATH/Views/reports/goAnalytics.php(26): populateDropdownAnalytics('department', 'department_id', 'department_name', 'ROOTPATH/public', 'department', 'ROOTPATH/public')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/goAnalytics.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/goAnalytics', [], true)
+ 6 APPPATH/Controllers/ReportsController.php(1094): view('reports/goAnalytics', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 15:59:21 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1100.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->fetch_data()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:06:03 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1042.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:08:51 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:09:51 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:10:43 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:10:59 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:14:30 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:17:06 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:21:25 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:22:02 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:25:23 --> Call to a member function model() on null
+in APPPATH/Controllers/ReportsController.php on line 1030.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:32:30 --> Call to a member function get_departments() on null
+in APPPATH/Controllers/ReportsController.php on line 1027.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:33:19 --> Call to a member function select() on null
+in APPPATH/Models/ReportsModel.php on line 16.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:33:53 --> Call to a member function select() on null
+in APPPATH/Models/ReportsModel.php on line 16.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:34:17 --> Call to a member function select() on null
+in APPPATH/Models/ReportsModel.php on line 16.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:35:32 --> Call to a member function table() on null
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:39:28 --> Call to a member function table() on null
+in APPPATH/Models/ReportsModel.php on line 17.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:40:53 --> Call to a member function table() on null
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 16:41:58 --> Call to a member function table() on null
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(1028): App\Models\ReportsModel->get_departments()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->goAnalytics()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 17:11:19 --> syntax error, unexpected 'else' (T_ELSE), expecting end of file
+in APPPATH/Views/reports/tenderAnalytics.php on line 60.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 3 APPPATH/Controllers/ReportsController.php(487): view('reports/tenderAnalytics', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-20 17:15:39 --> syntax error, unexpected end of file, expecting elseif (T_ELSEIF) or else (T_ELSE) or endif (T_ENDIF)
+in APPPATH/Views/reports/tenderAnalytics.php on line 301.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/tenderAnalytics', [], true)
+ 3 APPPATH/Controllers/ReportsController.php(487): view('reports/tenderAnalytics', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->tenderAnalytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

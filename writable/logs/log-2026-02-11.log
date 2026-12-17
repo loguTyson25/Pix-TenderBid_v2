@@ -1,0 +1,30 @@
+ERROR - 2026-02-11 06:42:48 --> mysqli_sql_exception: Unknown column 'a.tender_ref_no' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT `si`.`te...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `si`.`te...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `si`.`te...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT `si`.`te...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/apiTenderAwardController.php(102): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ApiTenderAwardController->index()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiTenderAwardController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-11 06:42:48 --> Unknown column 'a.tender_ref_no' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT `si`.`tender_id`, `a`.`tender_initiation_id`, `a`.`tender_ref_no`, `b`.`govt_order_name`, `b`.`go_number`, `c`.`division_name`, `d`.`district_name`, `e`.`work_type_main`, `e`.`work_type_sub`, `co`.`contractor_name`, `co`.`contractor_email`, `cst`.`contractor_quote_percentage`, `cst`.`contractor_tender_quote_final_amount`, `si`.`created_at` AS `Tender_Awarded_Date`
+FROM `tender_initiation` `a`
+JOIN `govt_orders` `b` ON `a`.`tender_govt_id` = `b`.`govt_order_id`
+JOIN `divisions` `c` ON `a`.`tender_division` = `c`.`division_id`
+JOIN `districts` `d` ON `a`.`tender_district` = `d`.`district_id`
+JOIN `work_type` `e` ON `a`.`work_type_sub_cat_id` = `e`.`work_type_id`
+LEFT JOIN `tender_session_info` `si` ON `a`.`tender_initiation_id` = `si`.`tender_id`
+LEFT JOIN `contractors` `co` ON `si`.`contractor_id` = `co`.`contractor_id`
+LEFT JOIN `contractor_submitted_tenders` `cst` ON `co`.`contractor_id` = `cst`.`contractor_id`
+WHERE `si`.`session_step_name` = :si.session_step_name:
+AND `co`.`contractor_name` IS NOT NULL', [...], false)
+ 2 APPPATH/Controllers/apiTenderAwardController.php(102): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ApiTenderAwardController->index()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiTenderAwardController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

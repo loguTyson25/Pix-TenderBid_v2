@@ -1,0 +1,9 @@
+CRITICAL - 2025-11-12 06:28:21 --> syntax error, unexpected '$conid' (T_VARIABLE)
+in APPPATH/Views/tender/viewAndopenSession.php on line 1169.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(3148): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('912')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

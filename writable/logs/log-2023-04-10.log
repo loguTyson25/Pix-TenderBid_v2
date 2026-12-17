@@ -1,0 +1,239 @@
+CRITICAL - 2023-04-10 06:21:40 --> Class 'App\Controllers\ReportsModel' not found
+in APPPATH/Controllers/ReportsController.php on line 18.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:22:43 --> Too few arguments to function App\Models\ReportsModel::__construct(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php on line 19 and exactly 1 expected
+in APPPATH/Models/ReportsModel.php on line 10.
+ 1 APPPATH/Controllers/ReportsController.php(19): App\Models\ReportsModel->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:26:15 --> Too few arguments to function App\Models\ReportsModel::__construct(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php on line 19 and exactly 1 expected
+in APPPATH/Models/ReportsModel.php on line 10.
+ 1 APPPATH/Controllers/ReportsController.php(19): App\Models\ReportsModel->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 3 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:30:10 --> Call to a member function get() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:30:47 --> Call to a member function golist() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:31:44 --> Call to a member function golist() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:32:40 --> Call to a member function golist() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:33:28 --> Call to a member function golist() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:44:18 --> Call to a member function golist() on null
+in APPPATH/Controllers/ReportsController.php on line 59.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 06:44:54 --> Call to a member function query() on null
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->golist()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 07:15:02 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::where()
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->golist()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 07:15:24 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::where()
+in APPPATH/Models/ReportsModel.php on line 18.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->golist()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 07:17:50 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Models/ReportsModel.php on line 20.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->golist()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 07:20:14 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::get()
+in APPPATH/Models/ReportsModel.php on line 20.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->golist()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:26:53 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::group_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(60): App\Models\ReportsModel->fetchData('contractors', 'ROOTPATH/public', 'contractor_district')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:27:58 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::group_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(61): App\Models\ReportsModel->fetchData('contractors', [], 'contractor_district')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:29:54 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::group_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(61): App\Models\ReportsModel->fetchData('contractors', [], 'contractor_district', 'contractor_id', 10)
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:29:57 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::group_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(61): App\Models\ReportsModel->fetchData('contractors', [], 'contractor_district', 'contractor_id', 10)
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:30:44 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::order_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(61): App\Models\ReportsModel->fetchData('contractors', [], 'contractor_district', 'contractor_id', 10)
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 08:31:05 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::order_by()
+in APPPATH/Models/ReportsModel.php on line 31.
+ 1 APPPATH/Controllers/ReportsController.php(61): App\Models\ReportsModel->fetchData('contractors', [], 'contractor_district', 'contractor_id', 10)
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 09:45:02 --> Call to undefined method App\Controllers\ReportsController::db()
+in APPPATH/Controllers/ReportsController.php on line 87.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 10:15:10 --> Cannot use object of type stdClass as array
+in APPPATH/Controllers/ReportsController.php on line 87.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 10:15:33 --> Cannot use object of type stdClass as array
+in APPPATH/Controllers/ReportsController.php on line 87.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-04-10 11:37:20 --> mysqli_sql_exception: Table 'tahdcotips.statusstatus' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from s...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from s...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from s...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(229): CodeIgniter\Database\BaseConnection->query('select * from s...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/reports/reports.php(86): populateDropdown('statusstatus', 'status_text')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(213): include('/home/tc1b6wl0e...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Common.php(1177): CodeIgniter\View\View->render('reports/reports', Array, true)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(95): view('reports/reports', Array)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2023-04-10 11:37:20 --> Table 'tahdcotips.statusstatus' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(229): CodeIgniter\Database\BaseConnection->query('select * from statusstatus')
+ 2 APPPATH/Views/reports/reports.php(86): populateDropdown('statusstatus', 'status_text')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/reports/reports.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('reports/reports', [], true)
+ 6 APPPATH/Controllers/ReportsController.php(95): view('reports/reports', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->reports()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-04-10 18:23:06 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ':0:
+AND 1 = :1:' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(98): App\Models\ReportsModel->fetchData('contractors', Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->analytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-04-10 18:23:06 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ':0:
+AND 1 = :1:' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `contractors`
+WHERE 0 = :0:
+AND 1 = :1:', [...], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(98): App\Models\ReportsModel->fetchData('contractors', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->analytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-04-10 18:32:41 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ':0:
+AND 1 = :1:' at line 3 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ReportsController.php(101): App\Models\ReportsModel->fetchData('contractors', Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ReportsController->analytics()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-04-10 18:32:41 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ':0:
+AND 1 = :1:' at line 3
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `contractors`
+WHERE 0 = :0:
+AND 1 = :1:', [...], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/ReportsController.php(101): App\Models\ReportsModel->fetchData('contractors', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->analytics()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-10 18:53:43 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::get()
+in APPPATH/Controllers/ReportsController.php on line 101.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->analytics()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

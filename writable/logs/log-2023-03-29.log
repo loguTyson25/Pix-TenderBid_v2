@@ -1,0 +1,36 @@
+CRITICAL - 2023-03-29 16:55:45 --> Cannot use object of type stdClass as array
+in APPPATH/Controllers/ContractorsController.php on line 212.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('32')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-29 17:03:34 --> Cannot use object of type stdClass as array
+in APPPATH/Views/contractors/viewandApply.php on line 249.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/viewandApply', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(217): view('contractors/viewandApply', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('32')
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-29 17:18:32 --> Use of undefined constant boq - assumed 'boq' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/contractors/viewandApply.php on line 263.
+ 1 APPPATH/Views/contractors/viewandApply.php(263): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant boq - assumed \'boq\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/contractors/viewandApply.php', 263, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/viewandApply.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/viewandApply', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(217): view('contractors/viewandApply', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->viewAndapplyTender('32')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-29 20:24:43 --> syntax error, unexpected ')'
+in APPPATH/Views/tender/openTendersList.php on line 112.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/openTendersList', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1030): view('tender/openTendersList', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->openTendersList()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

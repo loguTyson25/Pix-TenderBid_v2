@@ -1,0 +1,206 @@
+CRITICAL - 2023-10-03 03:48:00 --> Call to a member function isValid() on bool
+in APPPATH/Controllers/DocumentUploadController.php on line 83.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 03:48:57 --> Call to a member function isValid() on bool
+in APPPATH/Controllers/DocumentUploadController.php on line 83.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:05:37 --> Call to a member function isValid() on bool
+in APPPATH/Controllers/DocumentUploadController.php on line 83.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:17:48 --> Call to a member function isValid() on array
+in APPPATH/Controllers/DocumentUploadController.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:19:05 --> Call to a member function getRandomName() on array
+in APPPATH/Controllers/DocumentUploadController.php on line 105.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:26:31 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::file()
+in APPPATH/Controllers/DocumentUploadController.php on line 92.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:27:45 --> Call to undefined method CodeIgniter\HTTP\IncomingRequest::file()
+in APPPATH/Controllers/DocumentUploadController.php on line 96.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:28:37 --> Call to undefined function App\Controllers\equest()
+in APPPATH/Controllers/DocumentUploadController.php on line 75.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:29:39 --> Call to a member function getClientOriginalName() on array
+in APPPATH/Controllers/DocumentUploadController.php on line 98.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 04:31:24 --> Call to a member function getClientOriginalName() on array
+in APPPATH/Controllers/DocumentUploadController.php on line 98.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-03 04:34:44 --> mysqli_sql_exception: Column 'tender_initiation' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `te...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `te...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `te...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `te...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/DocumentUploadController.php(178): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-10-03 04:34:44 --> Column 'tender_initiation' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tenderawared_doc` (`contractor_id`, `tender_initiation`, `tender_ref_number`, `wo_signed_doc`, `Negotiation_signed_doc`, `others_doc`, `CreatedBy`) VALUES (:contractor_id:, :tender_initiation:, :tender_ref_number:, :wo_signed_doc:, :Negotiation_signed_doc:, :others_doc:, :CreatedBy:)', [...], false)
+ 2 APPPATH/Controllers/DocumentUploadController.php(178): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:07:52 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 158.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:08:25 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 158.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:09:25 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 158.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:10:19 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 158.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:11:26 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 158.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:12:15 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+in APPPATH/Controllers/DocumentUploadController.php on line 159.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:19:38 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 194.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:21:01 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 194.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:22:30 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 194.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:23:20 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 195.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:24:10 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 197.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:24:31 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 197.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:24:53 --> Cannot use object of type stdClass as array
+in APPPATH/Controllers/DocumentUploadController.php on line 181.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:25:13 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 197.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:25:44 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 197.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:27:22 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 199.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:28:14 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 198.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:29:21 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 198.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:30:00 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 198.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:31:18 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 198.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-03 07:32:46 --> Call to undefined function App\Controllers\now()
+in APPPATH/Controllers/DocumentUploadController.php on line 199.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

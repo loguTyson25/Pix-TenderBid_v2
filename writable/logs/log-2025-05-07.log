@@ -1,0 +1,432 @@
+ERROR - 2025-05-07 06:41:46 --> mysqli_sql_exception: Unknown column 'c.valid_to' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(99): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-07 06:41:46 --> Unknown column 'c.valid_to' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(99): CodeIgniter\Database\BaseConnection->query('
+        SELECT
+            d.division_name AS division_name,
+            ds.district_name AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 2 THEN 1 ELSE 0 END) AS approved_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+            -- Licenses expiring in the next 3 months
+            SUM(CASE 
+                WHEN c.valid_to > CURDATE() AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_3_month,
+            
+            -- Licenses expiring between 3 and 6 months from now
+            SUM(CASE 
+                WHEN c.valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_6_month,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+        FROM contractors c
+        LEFT JOIN divisions d ON c.contractor_division = d.division_id
+        LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+        GROUP BY d.division_name, ds.district_name
+     UNION ALL 
+        SELECT
+            \'All Divisions\' AS division_name,
+            \'All Districts\' AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN contractor_status = 1 AND approved_status = 2 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND approved_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE 
+                WHEN c.valid_to > CURDATE() AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH)
+                THEN 1 ELSE 0 
+            END),
+            SUM(CASE 
+                WHEN c.valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH)
+                THEN 1 ELSE 0 
+            END),
+            SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END)
+        FROM contractors
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-07 06:45:50 --> mysqli_sql_exception: Unknown column 'c.valid_to' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(99): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-07 06:45:50 --> Unknown column 'c.valid_to' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(99): CodeIgniter\Database\BaseConnection->query('
+        SELECT
+            d.division_name AS division_name,
+            ds.district_name AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 2 THEN 1 ELSE 0 END) AS approved_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+            -- Licenses expiring in the next 3 months
+            SUM(CASE 
+                WHEN c.valid_to > CURDATE() AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_3_month,
+            
+            -- Licenses expiring between 3 and 6 months from now
+            SUM(CASE 
+                WHEN c.valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_6_month,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+        FROM contractors c
+        LEFT JOIN divisions d ON c.contractor_division = d.division_id
+        LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+        GROUP BY d.division_name, ds.district_name
+     UNION ALL 
+        SELECT
+            \'All Divisions\' AS division_name,
+            \'All Districts\' AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN contractor_status = 1 AND approved_status = 2 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND approved_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE 
+                WHEN valid_to > CURDATE() AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH)
+                THEN 1 ELSE 0 
+            END),
+            SUM(CASE 
+                WHEN valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH)
+                THEN 1 ELSE 0 
+            END),
+            SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END)
+        FROM contractors
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-07 06:49:40 --> mysqli_sql_exception: Unknown column 'c.approved_status' in 'SELECT' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(93): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-07 06:49:40 --> Unknown column 'c.approved_status' in 'SELECT'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(93): CodeIgniter\Database\BaseConnection->query('
+        SELECT
+            d.division_name AS division_name,
+            ds.district_name AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 2 THEN 1 ELSE 0 END) AS approved_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+            -- Licenses expiring in the next 3 months
+            SUM(CASE 
+                WHEN c.valid_to > CURDATE() AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_3_month,
+            
+            -- Licenses expiring between 3 and 6 months from now
+            SUM(CASE 
+                WHEN c.valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH)
+                THEN 1 ELSE 0 
+            END) AS renewal_due_6_month,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+        FROM contractors c
+        LEFT JOIN divisions d ON c.contractor_division = d.division_id
+        LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+        GROUP BY d.division_name, ds.district_name
+     UNION ALL 
+        SELECT
+            \'All Divisions\' AS division_name,
+            \'All Districts\' AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN contractor_status = 1 AND approved_status = 2 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 6 MONTH) THEN 1 ELSE 0 END),
+            SUM(CASE WHEN valid_to BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 MONTH) THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND blocked_status = 1 THEN 1 ELSE 0 END),
+            SUM(CASE WHEN contractor_status = 0 AND terminated_status = 1 THEN 1 ELSE 0 END)
+        FROM contractors
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 08:44:31 --> syntax error, unexpected ','
+in APPPATH/Controllers/ContractorsController.php on line 330.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 09:32:30 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4093.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 09:32:55 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4093.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 09:35:53 --> syntax error, unexpected '=', expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 4107.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 09:35:58 --> syntax error, unexpected '=', expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 4107.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 09:36:31 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4093.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-07 10:49:29 --> mysqli_sql_exception: Table 'etendertahdco_tips.appVariables' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->index()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-05-07 10:49:29 --> Table 'etendertahdco_tips.appVariables' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(1602): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `appVariables`', [], false)
+ 2 APPPATH/Models/ReportsModel.php(40): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH/Controllers/Settings.php(31): App\Models\ReportsModel->fetchData('appVariables')
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 10:59:53 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 53.
+ 1 APPPATH/Views/settings/home.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 53, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 11:06:15 --> syntax error, unexpected '=', expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 467.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 11:06:46 --> syntax error, unexpected '=', expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 467.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 11:41:41 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/controctorApproval.php on line 146.
+ 1 APPPATH/Views/contractors/controctorApproval.php(146): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/controctorApproval.php', 146, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/controctorApproval.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/controctorApproval', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(496): view('contractors/controctorApproval', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 11:43:48 --> syntax error, unexpected '}'
+in APPPATH/Controllers/ContractorsController.php on line 455.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 12:17:13 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4100.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 12:21:21 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4108.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 12:25:38 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 4110.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 12:30:42 --> Call to a member function where() on array
+in APPPATH/Views/contractors/contractorHome.php on line 16.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 4 APPPATH/Controllers/ContractorsController.php(219): view('contractors/contractorHome', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:02 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/contractorHome.php(2): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(219): view('contractors/contractorHome', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:03 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/home.php(19): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(153): view('contractors/home', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:17 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/ContractorsReneval.php(2): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/ContractorsReneval.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/ContractorsReneval', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(577): view('contractors/ContractorsReneval', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsReneval()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:21 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/ContractorsReneval.php(2): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/ContractorsReneval.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/ContractorsReneval', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(577): view('contractors/ContractorsReneval', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsReneval()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:25 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/ContractorsReneval.php(2): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/ContractorsReneval.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/ContractorsReneval', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(577): view('contractors/ContractorsReneval', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsReneval()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:33 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/home.php(19): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(153): view('contractors/home', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 13:20:36 --> syntax error, unexpected 'endif' (T_ENDIF)
+in APPPATH/Views/common/sidebar.php on line 85.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('common/sidebar', [], true)
+ 3 APPPATH/Views/contractors/home.php(19): view('common/sidebar')
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/home.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/home', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(153): view('contractors/home', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 18:08:38 --> syntax error, unexpected '=>' (T_DOUBLE_ARROW)
+in APPPATH/Controllers/ContractorsController.php on line 659.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-07 18:21:30 --> Call to a member function where() on null
+in APPPATH/Controllers/ContractorsController.php on line 562.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsReneval()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

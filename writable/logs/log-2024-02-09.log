@@ -1,0 +1,12 @@
+CRITICAL - 2024-02-09 04:31:43 --> array_values() expects parameter 1 to be array, null given
+in APPPATH/Views/tender/awardConfirmation.php on line 143.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_values() expects parameter 1 to be array, null given', 'APPPATH/Views/tender/awardConfirmation.php', 143, [...])
+ 2 APPPATH/Views/tender/awardConfirmation.php(143): array_values(null)
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/awardConfirmation.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/awardConfirmation', [], true)
+ 6 APPPATH/Controllers/TendersController.php(1525): view('tender/awardConfirmation', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->awardConfirmation()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,18 @@
+CRITICAL - 2023-10-25 04:32:10 --> sizeof(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/apiTenderAwardController.php on line 83.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sizeof(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/apiTenderAwardController.php', 83, [...])
+ 2 APPPATH/Controllers/apiTenderAwardController.php(83): sizeof(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->getdivisionbydis()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-25 04:46:11 --> syntax error, unexpected '$data' (T_VARIABLE)
+in APPPATH/Controllers/apiTenderAwardController.php on line 81.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/apiTenderAwardController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\apiTenderAwardController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\apiTenderAwardController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\apiTenderAwardController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\apiTenderAwardController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

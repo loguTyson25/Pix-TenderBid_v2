@@ -1,0 +1,123 @@
+CRITICAL - 2024-10-26 13:40:49 --> array_unique() expects parameter 1 to be array, string given
+in APPPATH/Controllers/ContractorsController.php on line 78.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_unique() expects parameter 1 to be array, string given', 'APPPATH/Controllers/ContractorsController.php', 78, [...])
+ 2 APPPATH/Controllers/ContractorsController.php(78): array_unique('61,73,76,80,81,62,63,67,77,72,74,79,64,82,83,59,65,66,68,69,70,71,75,78,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,240,256,257,240,273,256,274,257,275,273,276,274,277,275,276,277,262,251,252,254,255,271,269,270,285,286,287,288,289,290,333,334,335,336,337,338,339,341,371,325,326,328,329,330,373,377,381,372,414,415,416,417,418,419,822,822,823,822,466,466,466,468,469,469,473,818,818,820,475,816,475,816,482,476,476,482,484,484,484,484,486,488,488,491,528,491,468,674,468,497,528,504,504,865,515,865,446,532,521,534,521,525,535,535,536,422,539,613,620,684,621,622,540,541,540,541,604,605,606,623,631,653,609,611,612,609,447,611,448,612,449,450,454,632,455,633,634,636,720,639,640,641,643,713,715,750,751,753,754,866,755,758,758,760,762,784,787,788,790,791,794,819,821,425,426,427,451,452,453,431,433,526,434,542,543,436,544,471,487,545,546,547,548,489,551,552,481,648,649,668,553,554,499,555,500,557,569,648,649,498,570,572,503,574,505,507,506,506,575,712,576,517,577,814,579,512,584,586,556,558,694,559,589,591,563,564,597,565,566,598,600,561,562,603,567,568,607,571,610,614,616,617,594,618,595,619,596,615,601,624,602,625,626,627,708,628,629,630,771,642,773,644,645,778,646,780,647,783,650,789,651,651,652,652,796,654,656,657,658,658,659,659,660,809,661,661,810,662,662,857,858,663,859,664,860,811,665,812,666,666,813,667,667,669,670,807,671,670,808,671,680,861,683,686,695,686,696,695,698,831,699,832,725,833,726,834,835,727,836,728,835,729,836,730,731,732,764,765,733,734,766,735,767,763,768,770,776,830,772,774,774,837,837,838,838,837,839,838,840,840,867,560')
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:04:43 --> mysqli_sql_exception: Table 'etendertahdco_tips.contractors_tenders' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from c...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from c...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from c...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(69): CodeIgniter\Database\BaseConnection->query('select * from c...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:04:43 --> Table 'etendertahdco_tips.contractors_tenders' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(69): CodeIgniter\Database\BaseConnection->query('select * from contractors_tenders where contractor_id=36')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:09:19 --> mysqli_sql_exception: Table 'etendertahdco_tips.contractors_tenders' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from c...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from c...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from c...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(69): CodeIgniter\Database\BaseConnection->query('select * from c...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:09:19 --> Table 'etendertahdco_tips.contractors_tenders' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(69): CodeIgniter\Database\BaseConnection->query('select * from contractors_tenders where contractor_id=36')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:28:54 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'order by tender_last_date_submission ASC' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2527): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->assigned()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:28:54 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'order by tender_last_date_submission ASC' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(2527): CodeIgniter\Database\BaseConnection->query('select * from tender_initiation where tender_initiation_id in (61,73,76,80,81,62,63,67,77,72,74,79,64,82,83,59,65,66,68,69,70,71,75,78,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,240,256,257,240,273,256,274,257,275,273,276,274,277,275,276,277,262,251,252,254,255,271,269,270,285,286,287,288,289,290,333,334,335,336,337,338,339,341,371,325,326,328,329,330,373,377,381,372,414,415,416,417,418,419,822,822,823,822,466,466,466,468,469,469,473,818,818,820,475,816,475,816,482,476,476,482,484,484,484,484,486,488,488,491,528,491,468,674,468,497,528,504,504,865,515,865,446,532,521,534,521,525,535,535,536,422,539,613,620,684,621,622,540,541,540,541,604,605,606,623,631,653,609,611,612,609,447,611,448,612,449,450,454,632,455,633,634,636,720,639,640,641,643,713,715,750,751,753,754,866,755,758,758,760,762,784,787,788,790,791,794,819,821,425,426,427,451,452,453,431,433,526,434,542,543,436,544,471,487,545,546,547,548,489,551,552,481,648,649,668,553,554,499,555,500,557,569,648,649,498,570,572,503,574,505,507,506,506,575,712,576,517,577,814,579,512,584,586,556,558,694,559,589,591,563,564,597,565,566,598,600,561,562,603,567,568,607,571,610,614,616,617,594,618,595,619,596,615,601,624,602,625,626,627,708,628,629,630,771,642,773,644,645,778,646,780,647,783,650,789,651,651,652,652,796,654,656,657,658,658,659,659,660,809,661,661,810,662,662,857,858,663,859,664,860,811,665,812,666,666,813,667,667,669,670,807,671,670,808,671,680,861,683,686,695,686,696,695,698,831,699,832,725,833,726,834,835,727,836,728,835,729,836,730,731,732,764,765,733,734,766,735,767,763,768,770,776,830,772,774,774,837,837,838,838,837,839,838,840,840,560) and tender_last_date_submission >= CURDATE()  AND ( (tender_boq_amount < 20000000 AND tender_division = 5)  OR (tender_boq_amount >= 20000000) order by tender_last_date_submission ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->assigned()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:33:03 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')  OR (tender_boq_amount >= 20000000))' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2569): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:33:03 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')  OR (tender_boq_amount >= 20000000))' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(2569): CodeIgniter\Database\BaseConnection->query('select * from tender_initiation where tender_initiation_id in (61,73,76,80,81,62,63,67,77,72,74,79,64,82,83,59,65,66,68,69,70,71,75,78,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,240,256,257,240,273,256,274,257,275,273,276,274,277,275,276,277,262,251,252,254,255,271,269,270,285,286,287,288,289,290,333,334,335,336,337,338,339,341,371,325,326,328,329,330,373,377,381,372,414,415,416,417,418,419,822,822,823,822,466,466,466,468,469,469,473,818,818,820,475,816,475,816,482,476,476,482,484,484,484,484,486,488,488,491,528,491,468,674,468,497,528,504,504,865,515,865,446,532,521,534,521,525,535,535,536,422,539,613,620,684,621,622,540,541,540,541,604,605,606,623,631,653,609,611,612,609,447,611,448,612,449,450,454,632,455,633,634,636,720,639,640,641,643,713,715,750,751,753,754,866,755,758,758,760,762,784,787,788,790,791,794,819,821,425,426,427,451,452,453,431,433,526,434,542,543,436,544,471,487,545,546,547,548,489,551,552,481,648,649,668,553,554,499,555,500,557,569,648,649,498,570,572,503,574,505,507,506,506,575,712,576,517,577,814,579,512,584,586,556,558,694,559,589,591,563,564,597,565,566,598,600,561,562,603,567,568,607,571,610,614,616,617,594,618,595,619,596,615,601,624,602,625,626,627,708,628,629,630,771,642,773,644,645,778,646,780,647,783,650,789,651,651,652,652,796,654,656,657,658,658,659,659,660,809,661,661,810,662,662,857,858,663,859,664,860,811,665,812,666,666,813,667,667,669,670,807,671,670,808,671,680,861,683,686,695,686,696,695,698,831,699,832,725,833,726,834,835,727,836,728,835,729,836,730,731,732,764,765,733,734,766,735,767,763,768,770,776,830,772,774,774,837,837,838,838,837,839,838,840,840,560) and (tender_financial_bid_opening_date >= CURDATE() OR tender_opening_date >=CURDATE()) AND ( (tender_boq_amount < 20000000 AND tender_division = )  OR (tender_boq_amount >= 20000000))')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:34:34 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+           OR (tender_boq_amount >= 20000000)
+       )' at line 2 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2570): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:34:34 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+           OR (tender_boq_amount >= 20000000)
+       )' at line 2
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(2570): CodeIgniter\Database\BaseConnection->query('select * from tender_initiation where tender_initiation_id in (61,73,76,80,81,62,63,67,77,72,74,79,64,82,83,59,65,66,68,69,70,71,75,78,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,240,256,257,240,273,256,274,257,275,273,276,274,277,275,276,277,262,251,252,254,255,271,269,270,285,286,287,288,289,290,333,334,335,336,337,338,339,341,371,325,326,328,329,330,373,377,381,372,414,415,416,417,418,419,822,822,823,822,466,466,466,468,469,469,473,818,818,820,475,816,475,816,482,476,476,482,484,484,484,484,486,488,488,491,528,491,468,674,468,497,528,504,504,865,515,865,446,532,521,534,521,525,535,535,536,422,539,613,620,684,621,622,540,541,540,541,604,605,606,623,631,653,609,611,612,609,447,611,448,612,449,450,454,632,455,633,634,636,720,639,640,641,643,713,715,750,751,753,754,866,755,758,758,760,762,784,787,788,790,791,794,819,821,425,426,427,451,452,453,431,433,526,434,542,543,436,544,471,487,545,546,547,548,489,551,552,481,648,649,668,553,554,499,555,500,557,569,648,649,498,570,572,503,574,505,507,506,506,575,712,576,517,577,814,579,512,584,586,556,558,694,559,589,591,563,564,597,565,566,598,600,561,562,603,567,568,607,571,610,614,616,617,594,618,595,619,596,615,601,624,602,625,626,627,708,628,629,630,771,642,773,644,645,778,646,780,647,783,650,789,651,651,652,652,796,654,656,657,658,658,659,659,660,809,661,661,810,662,662,857,858,663,859,664,860,811,665,812,666,666,813,667,667,669,670,807,671,670,808,671,680,861,683,686,695,686,696,695,698,831,699,832,725,833,726,834,835,727,836,728,835,729,836,730,731,732,764,765,733,734,766,735,767,763,768,770,776,830,772,774,774,837,837,838,838,837,839,838,840,840,560) and (tender_financial_bid_opening_date >= CURDATE() OR tender_opening_date >=CURDATE()) AND (
+           (tender_boq_amount < 20000000 AND tender_division = ) 
+           OR (tender_boq_amount >= 20000000)
+       ) ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-10-26 16:36:13 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') OR (tender_boq_amount >= 20000000)) and (tender_financial_bid_opening_date ...' at line 1 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select * from t...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select * from t...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select * from t...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2569): CodeIgniter\Database\BaseConnection->query('select * from t...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-10-26 16:36:13 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') OR (tender_boq_amount >= 20000000)) and (tender_financial_bid_opening_date ...' at line 1
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(2569): CodeIgniter\Database\BaseConnection->query('select * from tender_initiation where tender_initiation_id in (61,73,76,80,81,62,63,67,77,72,74,79,64,82,83,59,65,66,68,69,70,71,75,78,84,85,86,87,88,89,90,91,92,93,94,95,97,98,99,240,256,257,240,273,256,274,257,275,273,276,274,277,275,276,277,262,251,252,254,255,271,269,270,285,286,287,288,289,290,333,334,335,336,337,338,339,341,371,325,326,328,329,330,373,377,381,372,414,415,416,417,418,419,822,822,823,822,466,466,466,468,469,469,473,818,818,820,475,816,475,816,482,476,476,482,484,484,484,484,486,488,488,491,528,491,468,674,468,497,528,504,504,865,515,865,446,532,521,534,521,525,535,535,536,422,539,613,620,684,621,622,540,541,540,541,604,605,606,623,631,653,609,611,612,609,447,611,448,612,449,450,454,632,455,633,634,636,720,639,640,641,643,713,715,750,751,753,754,866,755,758,758,760,762,784,787,788,790,791,794,819,821,425,426,427,451,452,453,431,433,526,434,542,543,436,544,471,487,545,546,547,548,489,551,552,481,648,649,668,553,554,499,555,500,557,569,648,649,498,570,572,503,574,505,507,506,506,575,712,576,517,577,814,579,512,584,586,556,558,694,559,589,591,563,564,597,565,566,598,600,561,562,603,567,568,607,571,610,614,616,617,594,618,595,619,596,615,601,624,602,625,626,627,708,628,629,630,771,642,773,644,645,778,646,780,647,783,650,789,651,651,652,652,796,654,656,657,658,658,659,659,660,809,661,661,810,662,662,857,858,663,859,664,860,811,665,812,666,666,813,667,667,669,670,807,671,670,808,671,680,861,683,686,695,686,696,695,698,831,699,832,725,833,726,834,835,727,836,728,835,729,836,730,731,732,764,765,733,734,766,735,767,763,768,770,776,830,772,774,774,837,837,838,838,837,839,838,840,840,560)AND ((tender_boq_amount < 20000000 AND tender_division = ) OR (tender_boq_amount >= 20000000)) and (tender_financial_bid_opening_date >= CURDATE() OR tender_opening_date >=CURDATE())')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->preBidmeeting()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

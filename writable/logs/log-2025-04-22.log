@@ -1,0 +1,424 @@
+CRITICAL - 2025-04-22 01:13:53 --> syntax error, unexpected ';'
+in APPPATH/Controllers/ContractorsController.php on line 2539.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 02:15:12 --> syntax error, unexpected 'else' (T_ELSE)
+in APPPATH/Controllers/ContractorsController.php on line 2731.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-22 05:07:24 --> mysqli_sql_exception: Unknown column 'go_package_number' in 'INSERT INTO' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `go...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `go...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `go...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `go...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/GoModel.php(14): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(309): App\Models\GoModel->add(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-04-22 05:07:24 --> Unknown column 'go_package_number' in 'INSERT INTO'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `govt_orders` (`go_number`, `go_date`, `go_amount`, `go_revised_amount`, `go_final_amount`, `go_package_number`, `department_id`, `go_attachment`, `notification_details`, `tender_announcement_date`, `tender_available_from_date`, `tender_available_to_date`, `tender_pre_bid_meeting_date`, `tender_last_date_submission`, `tender_opening_date`, `tender_pre_bid_meeting_invite_link`, `created_by`, `ipaddress`) VALUES (:go_number:, :go_date:, :go_amount:, :go_revised_amount:, :go_final_amount:, :go_package_number:, :department_id:, :go_attachment:, :notification_details:, :tender_announcement_date:, :tender_available_from_date:, :tender_available_to_date:, :tender_pre_bid_meeting_date:, :tender_last_date_submission:, :tender_opening_date:, :tender_pre_bid_meeting_invite_link:, :created_by:, :ipaddress:)', [...], false)
+ 2 APPPATH/Models/GoModel.php(14): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH/Controllers/TendersController.php(309): App\Models\GoModel->add([...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-22 05:21:51 --> mysqli_sql_exception: Unknown column 'go_package_number' in 'INSERT INTO' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `go...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `go...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `go...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `go...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Models/GoModel.php(14): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(309): App\Models\GoModel->add(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-04-22 05:21:51 --> Unknown column 'go_package_number' in 'INSERT INTO'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `govt_orders` (`go_number`, `go_date`, `go_amount`, `go_revised_amount`, `go_final_amount`, `go_package_number`, `department_id`, `go_attachment`, `notification_details`, `tender_announcement_date`, `tender_available_from_date`, `tender_available_to_date`, `tender_pre_bid_meeting_date`, `tender_last_date_submission`, `tender_opening_date`, `tender_pre_bid_meeting_invite_link`, `created_by`, `ipaddress`) VALUES (:go_number:, :go_date:, :go_amount:, :go_revised_amount:, :go_final_amount:, :go_package_number:, :department_id:, :go_attachment:, :notification_details:, :tender_announcement_date:, :tender_available_from_date:, :tender_available_to_date:, :tender_pre_bid_meeting_date:, :tender_last_date_submission:, :tender_opening_date:, :tender_pre_bid_meeting_invite_link:, :created_by:, :ipaddress:)', [...], false)
+ 2 APPPATH/Models/GoModel.php(14): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH/Controllers/TendersController.php(309): App\Models\GoModel->add([...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 05:25:02 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/TendersController.php on line 315.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/TendersController.php', 315, [...])
+ 2 APPPATH/Controllers/TendersController.php(315): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 05:26:58 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/TendersController.php on line 315.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/TendersController.php', 315, [...])
+ 2 APPPATH/Controllers/TendersController.php(315): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 05:35:15 --> syntax error, unexpected 'else' (T_ELSE)
+in APPPATH/Controllers/TendersController.php on line 480.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/TendersController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TendersController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TendersController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\TendersController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\TendersController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 05:43:48 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/TendersController.php on line 317.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/TendersController.php', 317, [...])
+ 2 APPPATH/Controllers/TendersController.php(317): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:06:04 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:09:53 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Controllers/TendersController.php on line 656.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Controllers/TendersController.php', 656, [...])
+ 2 APPPATH/Controllers/TendersController.php(656): count(null)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submiteditGO()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:13:39 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:14:53 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:15:05 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:15:27 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:17:46 --> syntax error, unexpected '$panFile' (T_VARIABLE), expecting '('
+in APPPATH/Controllers/ContractorsController.php on line 2694.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 07:42:35 --> Argument 1 passed to _get_uri() must be of the type string, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Helpers/url_helper.php on line 102
+in SYSTEMPATH/Helpers/url_helper.php on line 34.
+ 1 SYSTEMPATH/Helpers/url_helper.php(102): _get_uri(null, Object(Config\App))
+ 2 SYSTEMPATH/Helpers/url_helper.php(127): site_url(null, null, Object(Config\App))
+ 3 APPPATH/Views/contractors/edit.php(370): base_url(null)
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/edit.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(2917): view('contractors/edit', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('544')
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 08:26:15 --> Argument 1 passed to _get_uri() must be of the type string, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Helpers/url_helper.php on line 102
+in SYSTEMPATH/Helpers/url_helper.php on line 34.
+ 1 SYSTEMPATH/Helpers/url_helper.php(102): _get_uri(null, Object(Config\App))
+ 2 SYSTEMPATH/Helpers/url_helper.php(127): site_url(null, null, Object(Config\App))
+ 3 APPPATH/Views/contractors/edit.php(370): base_url(null)
+ 4 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/edit.php')
+ 5 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 7 APPPATH/Controllers/ContractorsController.php(2917): view('contractors/edit', [...])
+ 8 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('544')
+ 9 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+10 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-04-22 08:40:41 --> mysqli_sql_exception: Unknown column 'work_Service_type' in 'INSERT INTO' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `te...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `te...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `te...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `te...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1226): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-04-22 08:40:41 --> Unknown column 'work_Service_type' in 'INSERT INTO'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tender_initiation` (`department_id`, `tender_govt_id`, `tender_announcement_date`, `tender_available_from_date`, `tender_available_to_date`, `tender_pre_bid_meeting_date`, `tender_pre_bid_meeting_invite_link`, `tender_last_date_submission`, `tender_opening_date`, `tender_financial_bid_opening_date`, `tender_financial_bid_end_date`, `work_type_main_cat_id`, `work_type_sub_cat_id`, `work_Service_type`, `work_type_cat`, `Strength`, `Count`, `tender_division`, `tender_district`, `SchemeName`, `Workserialno`, `tender_id`, `tender_document_cost`, `tender_boq_amount`, `tender_emd`, `tender_bid_type`, `tender_ref_number`) VALUES (:department_id:, :tender_govt_id:, :tender_announcement_date:, :tender_available_from_date:, :tender_available_to_date:, :tender_pre_bid_meeting_date:, :tender_pre_bid_meeting_invite_link:, :tender_last_date_submission:, :tender_opening_date:, :tender_financial_bid_opening_date:, :tender_financial_bid_end_date:, :work_type_main_cat_id:, :work_type_sub_cat_id:, :work_Service_type:, :work_type_cat:, :Strength:, :Count:, :tender_division:, :tender_district:, :SchemeName:, :Workserialno:, :tender_id:, :tender_document_cost:, :tender_boq_amount:, :tender_emd:, :tender_bid_type:, :tender_ref_number:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/TendersController.php(1226): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 08:51:43 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/edit.php on line 146.
+ 1 APPPATH/Views/contractors/edit.php(146): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/edit.php', 146, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/edit.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(2953): view('contractors/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('545')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 08:52:18 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/edit.php on line 146.
+ 1 APPPATH/Views/contractors/edit.php(146): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/edit.php', 146, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/edit.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(2953): view('contractors/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('545')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 11:46:31 --> A non-numeric value encountered
+in APPPATH/Controllers/ContractorsController.php on line 2733.
+ 1 APPPATH/Controllers/ContractorsController.php(2733): CodeIgniter\Debug\Exceptions->errorHandler(2, 'A non-numeric value encountered', 'APPPATH/Controllers/ContractorsController.php', 2733, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 12:40:49 --> Use of undefined constant base_url - assumed 'base_url' (this will throw an Error in a future version of PHP)
+in APPPATH/Views/contractors/edit.php on line 304.
+ 1 APPPATH/Views/contractors/edit.php(304): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant base_url - assumed \'base_url\' (this will throw an Error in a future version of PHP)', 'APPPATH/Views/contractors/edit.php', 304, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/edit.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(2965): view('contractors/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('552')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 16:29:27 --> Class 'App\Controllers\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3898.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 16:36:23 --> Class 'App\Controllers\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3898.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 16:38:32 --> Class 'App\Controllers\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3898.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 16:40:21 --> Class 'App\Controllers\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3899.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:30:48 --> Class 'App\Models\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3947.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:33:31 --> Class 'App\Models\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3947.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:34:23 --> Class 'App\Models\ContractorModel' not found
+in APPPATH/Controllers/ContractorsController.php on line 3947.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:45:57 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3951.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:47:53 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3951.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:48:48 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3953.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:53:44 --> Cannot use isset() on the result of an expression (you can use "null !== expression" instead)
+in APPPATH/Controllers/ContractorsController.php on line 3940.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-22 17:55:23 --> Cannot use isset() on the result of an expression (you can use "null !== expression" instead)
+in APPPATH/Controllers/ContractorsController.php on line 3940.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-22 17:56:29 --> syntax error, unexpected '='
+in APPPATH/Controllers/ContractorsController.php on line 3940.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 17:57:33 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:05:14 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:09:01 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:10:35 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:11:52 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:12:41 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3955.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:13:43 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3956.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:16:11 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3956.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:20:26 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3938.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:21:29 --> syntax error, unexpected '$sessData' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/ContractorsController.php on line 3891.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:22:44 --> syntax error, unexpected '$sessData' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/ContractorsController.php on line 3891.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:23:01 --> syntax error, unexpected '$sessData' (T_VARIABLE), expecting function (T_FUNCTION) or const (T_CONST)
+in APPPATH/Controllers/ContractorsController.php on line 3891.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-22 18:23:43 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3939.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

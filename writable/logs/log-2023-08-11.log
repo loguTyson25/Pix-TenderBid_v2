@@ -1,0 +1,30 @@
+CRITICAL - 2023-08-11 20:03:41 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 509.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-11 20:07:11 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 509.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-11 20:14:30 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 509.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-11 20:19:20 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 509.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-11 21:03:02 --> Call to a member function isValid() on null
+in APPPATH/Controllers/ContractorsController.php on line 509.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->appliedSubmitted()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

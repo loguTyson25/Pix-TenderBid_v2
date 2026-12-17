@@ -1,0 +1,121 @@
+name: Deploy to tendermanager-dev (Web Deploy)
+
+# Every push to main syncs the CodeIgniter 4 app to the site4now IIS site
+# over Web Deploy (msdeploy). No build step: the framework (system/) is
+# committed, there is no vendor/ dependency.
+#
+# Required repository secret:
+#   WEBDEPLOY_PASSWORD  - Web Deploy password from the hosting control panel
+#
+# Optional repository secret:
+#   DOTENV              - full contents of the server .env (CI_ENVIRONMENT,
+#                         app.baseURL, database.default.*). When set it is
+#                         deployed as .env; when not set the server .env is left alone.
+#                         The .env committed in the repo is a LOCAL one and is never deployed.
+#
+# DoNotDeleteRule: nothing that exists on the server is ever deleted, so
+# uploads, logs and sessions in writable/ survive every deploy.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-tendermanager-dev
+  cancel-in-progress: false
+
+env:
+  WEBDEPLOY_URL: https://win1232.site4now.net:8172/MsDeploy.axd?site=pixous002-001-subsite11
+  WEBDEPLOY_SITE: pixous002-001-subsite11
+  WEBDEPLOY_USER: pixous002-001
+  SITE_URL: https://tendermanager-dev.pixoustech.app
+
+jobs:
+  deploy:
+    runs-on: windows-latest
+    environment:
+      name: dev
+      url: https://tendermanager-dev.pixoustech.app/
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble deploy package
+        shell: pwsh
+        env:
+          DOTENV: ${{ secrets.DOTENV }}
+        run: |
+          $pkg = Join-Path $env:RUNNER_TEMP 'package'
+          New-Item -ItemType Directory -Force $pkg | Out-Null
+
+          $root = (Get-Location).Path
+          $skipDirs = '.git', '.github', 'tests' | ForEach-Object { Join-Path $root $_ }
+          # .env/env are local-only; info.php exposes phpinfo(); logs/sessions are runtime data.
+          robocopy $root $pkg /E /NFL /NDL /NJH /NJS /NP /XD @skipDirs `
+            /XF .env env .ftpquota system.log info.php phpunit.xml.dist *.log ci_session*
+          if ($LASTEXITCODE -ge 8) { throw "robocopy failed with exit code $LASTEXITCODE" }
+          $global:LASTEXITCODE = 0
+
+          if ($env:DOTENV) {
+            [IO.File]::WriteAllText((Join-Path $pkg '.env'), $env:DOTENV, (New-Object Text.UTF8Encoding $false))
+            Write-Host '.env written from DOTENV secret'
+            "DEPLOY_DOTENV=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          } else {
+            Write-Host 'DOTENV secret not set - server .env will not be touched'
+          }
+
+          "commit: $env:GITHUB_SHA`nbuilt:  $((Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm:ss')) UTC" |
+            Set-Content (Join-Path $pkg 'version.txt') -Encoding ascii
+
+          Write-Host "Package size: $([math]::Round((Get-ChildItem $pkg -Recurse -File | Measure-Object Length -Sum).Sum / 1MB, 1)) MB"
+          "PACKAGE_DIR=$pkg" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Ensure msdeploy is installed
+        shell: pwsh
+        run: |
+          $exe = 'C:\Program Files\IIS\Microsoft Web Deploy V3\msdeploy.exe'
+          if (-not (Test-Path $exe)) { choco install webdeploy -y --no-progress }
+          if (-not (Test-Path $exe)) { throw "msdeploy.exe not found at $exe" }
+          "MSDEPLOY=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Deploy with Web Deploy
+        shell: pwsh
+        env:
+          WEBDEPLOY_PASSWORD: ${{ secrets.WEBDEPLOY_PASSWORD }}
+        run: |
+          if (-not $env:WEBDEPLOY_PASSWORD) { throw 'Secret WEBDEPLOY_PASSWORD is not set.' }
+          $msArgs = @(
+            '-verb:sync',
+            "-source:contentPath=$env:PACKAGE_DIR",
+            "-dest:contentPath=$env:WEBDEPLOY_SITE,computerName=$env:WEBDEPLOY_URL,userName=$env:WEBDEPLOY_USER,password=$env:WEBDEPLOY_PASSWORD,authType=Basic",
+            '-allowUntrusted',
+            '-enableRule:DoNotDeleteRule',
+            '-retryAttempts:5',
+            '-retryInterval:3000'
+          )
+          if (-not $env:DEPLOY_DOTENV) {
+            $msArgs += '-skip:objectName=filePath,absolutePath=\\.env$'
+          }
+          & $env:MSDEPLOY @msArgs
+          if ($LASTEXITCODE -ne 0) { throw "msdeploy failed with exit code $LASTEXITCODE" }
+
+      - name: Verify deployment
+        shell: pwsh
+        run: |
+          $site = $env:SITE_URL.TrimEnd('/')
+          $content = $null
+          for ($i = 1; $i -le 6; $i++) {
+            try { $content = (Invoke-WebRequest "$site/version.txt" -UseBasicParsing -TimeoutSec 30 -Headers @{ 'Cache-Control' = 'no-cache' }).Content; break }
+            catch { Write-Host "Attempt $i/6 failed; retrying in 10s..."; Start-Sleep -Seconds 10 }
+          }
+          if ($content -is [byte[]]) { $content = [Text.Encoding]::UTF8.GetString($content) }
+          Write-Host $content
+          if ($content -notmatch $env:GITHUB_SHA) { throw "Live site is NOT serving commit $env:GITHUB_SHA" }
+          try {
+            $r = Invoke-WebRequest "$site/" -UseBasicParsing -TimeoutSec 60
+            Write-Host "Homepage: HTTP $($r.StatusCode)"
+          } catch {
+            Write-Host "::warning::Homepage returned an error: $($_.Exception.Message) - check DOTENV (DB settings) and PHP version in the hosting panel."
+          }

@@ -1,0 +1,57 @@
+CRITICAL - 2023-10-02 14:25:19 --> Cannot redeclare App\Controllers\DocumentUploadController::Docupload()
+in APPPATH/Controllers/DocumentUploadController.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-10-02 14:25:48 --> Cannot redeclare App\Controllers\DocumentUploadController::Docupload()
+in APPPATH/Controllers/DocumentUploadController.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-10-02 14:25:57 --> Cannot redeclare App\Controllers\DocumentUploadController::Docupload()
+in APPPATH/Controllers/DocumentUploadController.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-10-02 14:27:05 --> Cannot redeclare App\Controllers\DocumentUploadController::Docupload()
+in APPPATH/Controllers/DocumentUploadController.php on line 71.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2023-10-02 17:07:51 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '99' at line 4 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select cst.cont...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select cst.cont...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select cst.cont...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/DocumentUploadController.php(59): CodeIgniter\Database\BaseConnection->query('select cst.cont...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docupload('99')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-10-02 17:07:51 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '99' at line 4
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/DocumentUploadController.php(59): CodeIgniter\Database\BaseConnection->query('select cst.contractor_id,cst.tender_id,ti.tender_initiation_id,ti.tender_ref_number from tender_initiation ti
+            left join contractor_submitted_tenders cst on ti.tender_initiation_id=cst.tender_id
+            
+            where ti.tender_initiation_id 99')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docupload('99')
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-02 18:15:34 --> Too few arguments to function App\Controllers\DocumentUploadController::Docuploadfile(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH/Controllers/DocumentUploadController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-02 18:17:03 --> Too few arguments to function App\Controllers\DocumentUploadController::Docuploadfile(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH/Controllers/DocumentUploadController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-02 18:18:18 --> Too few arguments to function App\Controllers\DocumentUploadController::Docuploadfile(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH/Controllers/DocumentUploadController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-02 18:19:19 --> Too few arguments to function App\Controllers\DocumentUploadController::Docuploadfile(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH/Controllers/DocumentUploadController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

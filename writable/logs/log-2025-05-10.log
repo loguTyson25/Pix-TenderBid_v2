@@ -1,0 +1,277 @@
+ERROR - 2025-05-10 04:07:51 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'SUM(CASE WHEN c.contractor_status = 0 AND c.rejected_status = 1 THEN 1 ELSE 0...' at line 22 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('\n        SELECT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(110): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-05-10 04:07:51 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'SUM(CASE WHEN c.contractor_status = 0 AND c.rejected_status = 1 THEN 1 ELSE 0...' at line 22
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(110): CodeIgniter\Database\BaseConnection->query('
+        SELECT
+            d.division_name AS division_name,
+            ds.district_name AS district_name,
+            COUNT(*) AS total_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 2 THEN 1 ELSE 0 END) AS approved_contractors,
+            SUM(CASE WHEN c.contractor_status = 1 AND c.approved_status = 1 THEN 1 ELSE 0 END) AS waiting_for_approval,
+           -- Expiring within next 3 months (Month 1 to 3)
+            SUM(CASE 
+                    WHEN c.valid_to > CURDATE() 
+                     AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 3 MONTH) 
+                THEN 1 ELSE 0 
+            END) AS renewal_due_3_month,
+            
+            -- Expiring after 3 months but within 6 months (Month 4 to 6)
+            SUM(CASE 
+                WHEN c.valid_to > DATE_ADD(CURDATE(), INTERVAL 3 MONTH) 
+                     AND c.valid_to <= DATE_ADD(CURDATE(), INTERVAL 6 MONTH) 
+                THEN 1 ELSE 0 
+            END) AS renewal_due_6_month,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.blocked_status = 1 THEN 1 ELSE 0 END) AS blocked_contractors,
+            SUM(CASE WHEN c.contractor_status = 0 AND c.terminated_status = 1 THEN 1 ELSE 0 END) AS terminated_contractors
+            SUM(CASE WHEN c.contractor_status = 0 AND c.rejected_status = 1 THEN 1 ELSE 0 END) AS rejected_contractors
+        FROM contractors c
+        LEFT JOIN divisions d ON c.contractor_division = d.division_id
+        LEFT JOIN districts ds ON c.contractor_district = ds.district_id
+        GROUP BY d.division_name, ds.district_name
+        ORDER BY d.division_name
+    ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 07:55:29 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/create.php on line 345.
+ 1 APPPATH/Views/contractors/create.php(345): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/create.php', 345, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/create.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/create', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3146): view('contractors/create', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-10 07:57:08 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-10 07:57:08 --> 
+ERROR - 2025-05-10 07:57:08 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Sat, 10 May 2025 07:57:00 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;mail@iei.tahdco.com&gt;
+Return-Path: &lt;mail@iei.tahdco.com&gt;
+Reply-To: &lt;mail@iei.tahdco.com&gt;
+User-Agent: CodeIgniter
+X-Sender: mail@iei.tahdco.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;681f06cc8e2623.46939176@iei.tahdco.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_681f06cc8e2756.42528917&quot;
+</pre>
+CRITICAL - 2025-05-10 07:59:11 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/create.php on line 345.
+ 1 APPPATH/Views/contractors/create.php(345): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/create.php', 345, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/create.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/create', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3205): view('contractors/create', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 08:51:54 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:28 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:40 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:41 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:44 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:46 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:47 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:48 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:52:51 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:28 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:33 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:33 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:34 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:34 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:34 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:34 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:36 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 08:53:36 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3531.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 09:10:11 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/create.php on line 345.
+ 1 APPPATH/Views/contractors/create.php(345): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/create.php', 345, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/create.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/create', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3205): view('contractors/create', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:41:18 --> Invalid file: "contractors/view.php"
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('contractors/view.php')
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/view', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/view', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:44:04 --> Invalid file: "contractors/view.php"
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('contractors/view.php')
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/view', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/view', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:45:17 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:48:40 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('129')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:52:07 --> syntax error, unexpected '--' (T_DEC)
+in APPPATH/Views/contractors/contractorsView.php on line 177.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/contractorsView', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:56:24 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 195.
+ 1 APPPATH/Views/contractors/contractorsView.php(195): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 195, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3456): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 10:59:18 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3510.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 10:59:23 --> Cannot redeclare App\Controllers\ContractorsController::edit()
+in APPPATH/Controllers/ContractorsController.php on line 3510.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:05:05 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3458): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 11:07:57 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 212.
+ 1 APPPATH/Views/contractors/contractorsView.php(212): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 212, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3457): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('563')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 11:17:24 --> syntax error, unexpected '>'
+in APPPATH/Views/contractors/contractorsView.php on line 669.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(3474): view('contractors/contractorsView', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('435')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 11:36:29 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3458): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('435')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 11:37:45 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3458): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('435')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-10 11:38:50 --> Invalid argument supplied for foreach()
+in APPPATH/Views/contractors/contractorsView.php on line 193.
+ 1 APPPATH/Views/contractors/contractorsView.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/contractors/contractorsView.php', 193, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorsView.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorsView', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(3458): view('contractors/contractorsView', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->contractorsView('435')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

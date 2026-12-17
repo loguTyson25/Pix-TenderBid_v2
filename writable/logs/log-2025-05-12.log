@@ -1,0 +1,270 @@
+CRITICAL - 2025-05-12 03:54:20 --> syntax error, unexpected '<', expecting end of file
+in APPPATH/Views/tender/initiate.php on line 130.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 3 APPPATH/Controllers/TendersController.php(960): view('tender/initiate', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 04:32:15 --> syntax error, unexpected '--' (T_DEC)
+in APPPATH/Views/tender/initiate.php on line 121.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 3 APPPATH/Controllers/TendersController.php(960): view('tender/initiate', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 05:19:50 --> syntax error, unexpected '' (T_ENCAPSED_AND_WHITESPACE), expecting '-' or identifier (T_STRING) or variable (T_VARIABLE) or number (T_NUM_STRING)
+in APPPATH/Views/tender/initiate.php on line 98.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 3 APPPATH/Controllers/TendersController.php(960): view('tender/initiate', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-12 06:13:05 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-12 06:13:05 --> 
+ERROR - 2025-05-12 06:13:05 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Mon, 12 May 2025 06:12:57 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;mail@iei.tahdco.com&gt;
+Return-Path: &lt;mail@iei.tahdco.com&gt;
+Reply-To: &lt;mail@iei.tahdco.com&gt;
+User-Agent: CodeIgniter
+X-Sender: mail@iei.tahdco.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;6821916954daf0.21025214@iei.tahdco.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_6821916954dbd2.42758647&quot;
+</pre>
+ERROR - 2025-05-12 06:14:08 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-12 06:14:08 --> 
+ERROR - 2025-05-12 06:14:08 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Mon, 12 May 2025 06:13:57 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;mail@iei.tahdco.com&gt;
+Return-Path: &lt;mail@iei.tahdco.com&gt;
+Reply-To: &lt;mail@iei.tahdco.com&gt;
+User-Agent: CodeIgniter
+X-Sender: mail@iei.tahdco.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;682191a5968b08.40233793@iei.tahdco.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_682191a5968cc7.29538649&quot;
+</pre>
+ERROR - 2025-05-12 07:23:39 --> Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 07:30:03 --> Cannot send mail with no "From" header.<br>Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 07:31:56 --> Cannot send mail with no "From" header.<br>Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 07:37:47 --> Cannot send mail with no "From" header.<br>Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 07:45:01 --> Cannot send mail with no "From" header.<br>Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 07:46:30 --> Cannot send mail with no "From" header.<br><pre>
+</pre>
+ERROR - 2025-05-12 08:31:16 --> Cannot send mail with no "From" header.<br>Cannot send mail with no "From" header.<br><pre>
+</pre>
+CRITICAL - 2025-05-12 11:21:27 --> Call to a member function getFile() on array
+in APPPATH/Controllers/ContractorsController.php on line 3663.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('590')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 12:18:21 --> Call to a member function getFile() on array
+in APPPATH/Controllers/ContractorsController.php on line 3663.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->update('566')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 13:29:27 --> syntax error, unexpected ';', expecting ']'
+in APPPATH/Controllers/ContractorsController.php on line 3768.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:26:44 --> array_column() expects parameter 1 to be array, null given
+in APPPATH/Views/tender/editTender.php on line 123.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_column() expects parameter 1 to be array, null given', 'APPPATH/Views/tender/editTender.php', 123, [...])
+ 2 APPPATH/Views/tender/editTender.php(123): array_column(null, 'gopackageNo')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/editTender.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editTender', [], true)
+ 6 APPPATH/Controllers/TendersController.php(3196): view('tender/editTender', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('887')
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:44:32 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:44:53 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:45:23 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:45:58 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:46:02 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:46:09 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:46:24 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:47:08 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:47:26 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:50:43 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:51:17 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:51:22 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:54:25 --> Illegal string offset 'go_package_number'
+in APPPATH/Views/tender/initiate.php on line 126.
+ 1 APPPATH/Views/tender/initiate.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'go_package_number\'', 'APPPATH/Views/tender/initiate.php', 126, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:56:13 --> array_column() expects parameter 1 to be array, string given
+in APPPATH/Views/tender/initiate.php on line 127.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_column() expects parameter 1 to be array, string given', 'APPPATH/Views/tender/initiate.php', 127, [...])
+ 2 APPPATH/Views/tender/initiate.php(127): array_column('ROOTPATH/public', 'gopackageNo')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 6 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-12 15:57:09 --> array_column() expects parameter 1 to be array, string given
+in APPPATH/Views/tender/initiate.php on line 127.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_column() expects parameter 1 to be array, string given', 'APPPATH/Views/tender/initiate.php', 127, [...])
+ 2 APPPATH/Views/tender/initiate.php(127): array_column('ROOTPATH/public', 'gopackageNo')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 6 APPPATH/Controllers/TendersController.php(962): view('tender/initiate', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

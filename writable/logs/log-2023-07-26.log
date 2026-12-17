@@ -1,0 +1,94 @@
+CRITICAL - 2023-07-26 19:11:16 --> Too few arguments to function App\Controllers\TendersController::generatetenderNumber(), 0 passed in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php on line 934 and exactly 3 expected
+in APPPATH/Controllers/TendersController.php on line 3532.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->generatetenderNumber()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:09:43 --> Cannot use a scalar value as an array
+in APPPATH/Controllers/ContractorsController.php on line 98.
+ 1 APPPATH/Controllers/ContractorsController.php(98): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot use a scalar value as an array', 'APPPATH/Controllers/ContractorsController.php', 98, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:10:10 --> Cannot use a scalar value as an array
+in APPPATH/Controllers/ContractorsController.php on line 98.
+ 1 APPPATH/Controllers/ContractorsController.php(98): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot use a scalar value as an array', 'APPPATH/Controllers/ContractorsController.php', 98, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:15:31 --> Cannot use a scalar value as an array
+in APPPATH/Controllers/ContractorsController.php on line 101.
+ 1 APPPATH/Controllers/ContractorsController.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot use a scalar value as an array', 'APPPATH/Controllers/ContractorsController.php', 101, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:15:40 --> Cannot use a scalar value as an array
+in APPPATH/Controllers/ContractorsController.php on line 101.
+ 1 APPPATH/Controllers/ContractorsController.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot use a scalar value as an array', 'APPPATH/Controllers/ContractorsController.php', 101, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:18:23 --> Cannot use a scalar value as an array
+in APPPATH/Controllers/ContractorsController.php on line 109.
+ 1 APPPATH/Controllers/ContractorsController.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Cannot use a scalar value as an array', 'APPPATH/Controllers/ContractorsController.php', 109, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-26 20:20:12 --> count(): Parameter must be an array or an object that implements Countable
+in APPPATH/Views/contractors/contractorHome.php on line 64.
+ 1 APPPATH/Views/contractors/contractorHome.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'count(): Parameter must be an array or an object that implements Countable', 'APPPATH/Views/contractors/contractorHome.php', 64, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/contractors/contractorHome.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/contractorHome', [], true)
+ 5 APPPATH/Controllers/ContractorsController.php(123): view('contractors/contractorHome', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-26 20:45:15 --> mysqli_sql_exception: Unknown column 'swt_code' in 'field list' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('UPDATE `work_ty...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `work_ty...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `work_ty...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2462): CodeIgniter\Database\BaseConnection->query('UPDATE `work_ty...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(106): CodeIgniter\Database\BaseBuilder->update()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->updatesubworktype()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-26 20:45:15 --> Unknown column 'swt_code' in 'field list'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2462): CodeIgniter\Database\BaseConnection->query('UPDATE `work_type` SET `swt_code` = :swt_code:, `work_type_main_id` = :work_type_main_id:, `work_type_main` = :work_type_main:
+WHERE `work_type_id` = :work_type_id:', [...], false)
+ 2 APPPATH/Controllers/Settings.php(106): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->updatesubworktype()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-26 20:45:39 --> mysqli_sql_exception: Unknown column 'swt_code' in 'field list' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('UPDATE `work_ty...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `work_ty...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `work_ty...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2462): CodeIgniter\Database\BaseConnection->query('UPDATE `work_ty...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/Settings.php(106): CodeIgniter\Database\BaseBuilder->update()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\Settings->updatesubworktype()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-26 20:45:39 --> Unknown column 'swt_code' in 'field list'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2462): CodeIgniter\Database\BaseConnection->query('UPDATE `work_type` SET `swt_code` = :swt_code:, `work_type_main_id` = :work_type_main_id:, `work_type_main` = :work_type_main:
+WHERE `work_type_id` = :work_type_id:', [...], false)
+ 2 APPPATH/Controllers/Settings.php(106): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->updatesubworktype()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

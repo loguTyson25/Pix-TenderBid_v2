@@ -1,0 +1,230 @@
+ERROR - 2025-03-12 04:13:45 --> mysqli_sql_exception: Table 'etendertahdco_tips.scheme' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sid, SNa...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sid, SNa...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sid, SNa...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SNa...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 04:13:45 --> Table 'etendertahdco_tips.scheme' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SName FROM scheme WHERE ActiveStatus = 1 ORDER BY SName ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 04:15:03 --> mysqli_sql_exception: Table 'etendertahdco_tips.scheme' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sid, SNa...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sid, SNa...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sid, SNa...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SNa...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 04:15:03 --> Table 'etendertahdco_tips.scheme' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SName FROM scheme WHERE ActiveStatus = 1 ORDER BY SName ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 06:55:05 --> mysqli_sql_exception: Unknown column 'SchemeName' in 'INSERT INTO' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `te...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `te...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `te...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `te...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Model.php(729): CodeIgniter\BaseModel->insert(Array, true)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1170): CodeIgniter\Model->insert(Array)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#10 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-03-12 06:55:05 --> Unknown column 'SchemeName' in 'INSERT INTO'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tender_initiation` (`department_id`, `tender_govt_id`, `tender_division`, `tender_district`, `work_type_main_cat_id`, `work_type_sub_cat_id`, `SchemeName`, `tender_id`, `tender_document_cost`, `tender_boq_amount`, `tender_emd`, `tender_bid_type`, `tender_announcement_date`, `tender_available_from_date`, `tender_available_to_date`, `tender_pre_bid_meeting_date`, `tender_pre_bid_meeting_invite_link`, `tender_last_date_submission`, `tender_opening_date`, `tender_financial_bid_opening_date`, `tender_financial_bid_end_date`, `tender_ref_number`) VALUES (:department_id:, :tender_govt_id:, :tender_division:, :tender_district:, :work_type_main_cat_id:, :work_type_sub_cat_id:, :SchemeName:, :tender_id:, :tender_document_cost:, :tender_boq_amount:, :tender_emd:, :tender_bid_type:, :tender_announcement_date:, :tender_available_from_date:, :tender_available_to_date:, :tender_pre_bid_meeting_date:, :tender_pre_bid_meeting_invite_link:, :tender_last_date_submission:, :tender_opening_date:, :tender_financial_bid_opening_date:, :tender_financial_bid_end_date:, :tender_ref_number:)', [...], false)
+ 2 SYSTEMPATH/Model.php(329): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(729): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/TendersController.php(1170): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:05:15 --> mysqli_sql_exception: Column 'created_by' cannot be null in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('INSERT INTO `te...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `te...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `te...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `te...', Array, false)
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1192): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-03-12 07:05:15 --> Column 'created_by' cannot be null
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2295): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tender_documents` (`tender_id`, `document_name`, `path`, `reference_type`, `document_type`, `module_name`, `created_by`, `ipaddress`) VALUES (:tender_id:, :document_name:, :path:, :reference_type:, :document_type:, :module_name:, :created_by:, :ipaddress:)', [...], false)
+ 2 APPPATH/Controllers/TendersController.php(1192): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->submitTenderInitiation()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:05:40 --> mysqli_sql_exception: Table 'etendertahdco_tips.scheme' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sid, SNa...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sid, SNa...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sid, SNa...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SNa...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 07:05:40 --> Table 'etendertahdco_tips.scheme' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SName FROM scheme WHERE ActiveStatus = 1 ORDER BY SName ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:05:43 --> mysqli_sql_exception: Table 'etendertahdco_tips.scheme' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sid, SNa...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sid, SNa...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sid, SNa...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SNa...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 07:05:43 --> Table 'etendertahdco_tips.scheme' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SName FROM scheme WHERE ActiveStatus = 1 ORDER BY SName ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:07:10 --> mysqli_sql_exception: Table 'etendertahdco_tips.scheme' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT Sid, SNa...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT Sid, SNa...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT Sid, SNa...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SNa...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 07:07:10 --> Table 'etendertahdco_tips.scheme' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/ContractorsController.php(230): CodeIgniter\Database\BaseConnection->query('SELECT Sid, SName FROM scheme WHERE ActiveStatus = 1 ORDER BY SName ASC')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->getScheme()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-03-12 07:28:58 --> mysqli_sql_exception: Table 'etendertahdco_tips.tenderawared_doc' doesn't exist in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT DISTINCT...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT DISTINCT...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT DISTINCT...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/apiTenderAwardController.php(99): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2025-03-12 07:28:58 --> Table 'etendertahdco_tips.tenderawared_doc' doesn't exist
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/apiTenderAwardController.php(99): CodeIgniter\Database\BaseConnection->query('SELECT DISTINCT(si.tender_id), 
+       a.*, 
+       co.*, 
+       b.govt_order_id, b.govt_order_name, b.go_number, b.go_amount, b.go_final_amount, b.go_date, 
+       c.division_id, c.division_name, 
+       d.district_id, d.district_name, 
+       e.work_type_id, e.work_type_main, e.work_type_sub, 
+       f.bid_type, 
+       dep.department_name, dep.department_id as dept_id, dep.department_abv as dept_code, 
+       ccc.category_name, cccl.class_name, 
+       cond.division_name as con_division, 
+       cdi.district_name as con_district, 
+       ccc.category_name as con_category, 
+       si.created_at as Tender_Awarded_Date, 
+       
+       -- Concatenation with URL if value exists, otherwise \'not upload\'
+       IF(taw.wo_signed_doc IS NOT NULL, CONCAT(\'https://tender.tahdco.com/\', taw.wo_signed_doc), \'not upload\') as workorder, 
+       IF(taw.Negotiation_signed_doc IS NOT NULL, CONCAT(\'https://tender.tahdco.com/\', taw.Negotiation_signed_doc), \'not upload\') as Negotiation_signed_doc, 
+       IF(taw.others_doc IS NOT NULL, CONCAT(\'https://tender.tahdco.com/\', taw.others_doc), \'not upload\') as others_doc
+       
+FROM tender_initiation a
+JOIN govt_orders b ON a.tender_govt_id = b.govt_order_id
+JOIN divisions c ON a.tender_division = c.division_id
+JOIN districts d ON a.tender_district = d.district_id
+JOIN work_type e ON a.work_type_sub_cat_id = e.work_type_id
+JOIN bid_type f ON a.tender_bid_type = f.bid_type_id
+LEFT JOIN tender_session_info si ON a.tender_initiation_id = si.tender_id
+LEFT JOIN contractors co ON si.contractor_id = co.contractor_id
+LEFT JOIN departments dep ON b.department_id = dep.department_id
+LEFT JOIN divisions cond ON co.contractor_division = cond.division_id
+LEFT JOIN districts cdi ON co.contractor_district = cdi.district_id
+LEFT JOIN contractor_category ccc ON co.contractor_category = ccc.category_id
+LEFT JOIN contractor_class cccl ON co.contractor_class = cccl.class_id
+LEFT JOIN contractor_submitted_tenders cst ON co.contractor_id = cst.contractor_id
+LEFT JOIN tenderawared_doc taw ON a.tender_initiation_id = taw.tender_initiation
+WHERE si.session_step_name = \'tender_award\'
+  AND co.contractor_name IS NOT NULL
+  AND co.contractor_email IS NOT NULL
+  AND co.contractor_address IS NOT NULL
+  AND co.contractor_mobile IS NOT NULL
+  AND co.contractor_alt_mobile IS NOT NULL
+  AND co.contractor_companystreet1 IS NOT NULL
+  AND co.contractor_company_mobile1 IS NOT NULL
+  AND co.contractor_companyname IS NOT NULL  ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-12 08:57:29 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 3072.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('871')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-12 08:58:56 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 3072.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('871')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-12 09:00:52 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 3072.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('871')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-12 09:01:34 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 3065.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('871')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-03-12 09:15:00 --> syntax error, unexpected 'foreach' (T_FOREACH)
+in APPPATH/Views/tender/editTender.php on line 314.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/editTender', [], true)
+ 3 APPPATH/Controllers/TendersController.php(3104): view('tender/editTender', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->edit('871')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,28 @@
+CRITICAL - 2024-03-07 05:47:49 --> Undefined array key "Fdate"
+in APPPATH/Controllers/apiTenderAwardController.php on line 32.
+ 1 APPPATH/Controllers/apiTenderAwardController.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-03-07 05:48:41 --> Undefined array key "Fdate"
+in APPPATH/Controllers/apiTenderAwardController.php on line 32.
+ 1 APPPATH/Controllers/apiTenderAwardController.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-03-07 05:49:34 --> Undefined array key "Fdate"
+in APPPATH/Controllers/apiTenderAwardController.php on line 32.
+ 1 APPPATH/Controllers/apiTenderAwardController.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-03-07 07:00:14 --> Undefined array key "Fdate"
+in APPPATH/Controllers/apiTenderAwardController.php on line 32.
+ 1 APPPATH/Controllers/apiTenderAwardController.php(32): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

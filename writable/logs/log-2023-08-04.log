@@ -1,0 +1,36 @@
+CRITICAL - 2023-08-04 20:27:21 --> syntax error, unexpected 'else' (T_ELSE), expecting end of file
+in APPPATH/Views/tender/viewAndopenSession.php on line 219.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1904): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('99')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-04 20:27:40 --> syntax error, unexpected 'else' (T_ELSE), expecting end of file
+in APPPATH/Views/tender/viewAndopenSession.php on line 219.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1904): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('99')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-04 20:29:03 --> syntax error, unexpected 'else' (T_ELSE), expecting end of file
+in APPPATH/Views/tender/viewAndopenSession.php on line 219.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1904): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('99')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-04 20:41:07 --> syntax error, unexpected end of file
+in APPPATH/Views/tender/viewAndopenSession.php on line 1682.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(1904): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('99')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

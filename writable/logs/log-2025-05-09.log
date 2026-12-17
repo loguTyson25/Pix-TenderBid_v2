@@ -1,0 +1,95 @@
+CRITICAL - 2025-05-09 04:05:21 --> syntax error, unexpected '<'
+in APPPATH/Views/contractors/controctorApproval.php on line 166.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/controctorApproval', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(511): view('contractors/controctorApproval', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->ContractorsApproval()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 04:35:59 --> Call to a member function find() on null
+in APPPATH/Controllers/ContractorsController.php on line 4193.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->approveContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 06:33:38 --> Invalid argument supplied for foreach()
+in APPPATH/Views/settings/home.php on line 53.
+ 1 APPPATH/Views/settings/home.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH/Views/settings/home.php', 53, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/settings/home.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('settings/home', [], true)
+ 5 APPPATH/Controllers/Settings.php(64): view('settings/home', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Settings->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-05-09 10:23:21 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-09 10:23:21 --> 
+ERROR - 2025-05-09 10:23:21 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Fri, 9 May 2025 10:23:13 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;mail@iei.tahdco.com&gt;
+Return-Path: &lt;mail@iei.tahdco.com&gt;
+Reply-To: &lt;mail@iei.tahdco.com&gt;
+User-Agent: CodeIgniter
+X-Sender: mail@iei.tahdco.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;681dd791df8c81.21339712@iei.tahdco.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_681dd791df8da0.44367503&quot;
+</pre>
+ERROR - 2025-05-09 10:30:27 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2025-05-09 10:30:27 --> 
+ERROR - 2025-05-09 10:30:27 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br><pre>Date: Fri, 9 May 2025 10:30:18 +0000
+From: &quot;[TEAM TAHDCO]&quot; &lt;mail@iei.tahdco.com&gt;
+Return-Path: &lt;mail@iei.tahdco.com&gt;
+Reply-To: &lt;mail@iei.tahdco.com&gt;
+User-Agent: CodeIgniter
+X-Sender: mail@iei.tahdco.com
+X-Mailer: CodeIgniter
+X-Priority: 3 (Normal)
+Message-ID: &lt;681dd93ad39419.78610248@iei.tahdco.com&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_681dd93ad39503.54917204&quot;
+</pre>
+CRITICAL - 2025-05-09 11:28:32 --> syntax error, unexpected '<', expecting end of file
+in APPPATH/Views/tender/initiate.php on line 121.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 3 APPPATH/Controllers/TendersController.php(944): view('tender/initiate', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 13:00:43 --> Use of undefined constant gopackageNo - assumed 'gopackageNo' (this will throw an Error in a future version of PHP)
+in APPPATH/Controllers/TendersController.php on line 938.
+ 1 APPPATH/Controllers/TendersController.php(938): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant gopackageNo - assumed \'gopackageNo\' (this will throw an Error in a future version of PHP)', 'APPPATH/Controllers/TendersController.php', 938, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 13:05:54 --> Use of undefined constant gopackageNo - assumed 'gopackageNo' (this will throw an Error in a future version of PHP)
+in APPPATH/Controllers/TendersController.php on line 939.
+ 1 APPPATH/Controllers/TendersController.php(939): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant gopackageNo - assumed \'gopackageNo\' (this will throw an Error in a future version of PHP)', 'APPPATH/Controllers/TendersController.php', 939, [...])
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 13:15:10 --> array_column() expects parameter 1 to be array, null given
+in APPPATH/Views/tender/initiate.php on line 122.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_column() expects parameter 1 to be array, null given', 'APPPATH/Views/tender/initiate.php', 122, [...])
+ 2 APPPATH/Views/tender/initiate.php(122): array_column(null, 'gopackageNo')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 6 APPPATH/Controllers/TendersController.php(948): view('tender/initiate', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 8 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 9 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-09 13:27:04 --> Call to a member function query() on null
+in APPPATH/Controllers/TendersController.php on line 574.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->editGO('139')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

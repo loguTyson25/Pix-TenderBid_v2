@@ -1,0 +1,115 @@
+CRITICAL - 2025-04-23 03:37:46 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3939.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 03:39:23 --> Call to a member function get() on null
+in APPPATH/Controllers/ContractorsController.php on line 3939.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->statuschangeContractor()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:26:09 --> mkdir(): Invalid path
+in APPPATH/Controllers/DocumentUploadController.php on line 247.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'mkdir(): Invalid path', 'APPPATH/Controllers/DocumentUploadController.php', 247, [...])
+ 2 APPPATH/Controllers/DocumentUploadController.php(247): mkdir('ROOTPATH/public', 511, true)
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:29:08 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 311.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:35:07 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 262.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:41:26 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 261.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:47:42 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 263.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:51:43 --> syntax error, unexpected 'Doc1' (T_STRING), expecting ')'
+in APPPATH/Controllers/DocumentUploadController.php on line 390.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/DocumentUploadController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DocumentUploadController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DocumentUploadController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\DocumentUploadController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\DocumentUploadController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:53:14 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 361.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 06:57:36 --> Call to undefined method App\Controllers\DocumentUploadController::respond()
+in APPPATH/Controllers/DocumentUploadController.php on line 361.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\DocumentUploadController->Docuploadfile()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentUploadController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 08:39:34 --> syntax error, unexpected 'public' (T_PUBLIC), expecting end of file
+in APPPATH/Controllers/ContractorsController.php on line 4072.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH/Controllers/ContractorsController.php')
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ContractorsController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ContractorsController')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\ContractorsController')
+ 5 SYSTEMPATH/CodeIgniter.php(892): class_exists('\\App\\Controllers\\ContractorsController', true)
+ 6 SYSTEMPATH/CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 08:40:16 --> Call to a member function library() on null
+in APPPATH/Controllers/ContractorsController.php on line 16.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ContractorsController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 08:41:11 --> Call to a member function get_tender_by_contractor() on null
+in APPPATH/Controllers/ContractorsController.php on line 2967.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('554')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 08:52:05 --> Call to a member function get_tender_by_contractor() on null
+in APPPATH/Controllers/ContractorsController.php on line 2967.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('554')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 08:59:29 --> Call to a member function get_tender_by_contractor() on null
+in APPPATH/Controllers/ContractorsController.php on line 2967.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('554')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 09:35:16 --> syntax error, unexpected 'Not' (T_STRING), expecting ';' or ','
+in APPPATH/Views/contractors/edit.php on line 706.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/edit', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(2970): view('contractors/edit', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('554')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 10:20:56 --> Call to undefined method App\Controllers\ContractorsController::get_tender_by_contractor()
+in APPPATH/Controllers/ContractorsController.php on line 2967.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->edit('554')
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

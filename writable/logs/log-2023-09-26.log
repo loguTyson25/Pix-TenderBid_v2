@@ -1,0 +1,92 @@
+CRITICAL - 2023-09-26 04:44:19 --> Call to undefined function now()
+in APPPATH/Views/tender/openTendersList.php on line 117.
+ 1 SYSTEMPATH/View/View.php(213): include()
+ 2 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/openTendersList', [], true)
+ 4 APPPATH/Controllers/TendersController.php(1995): view('tender/openTendersList', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->openTendersList()
+ 6 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-26 05:28:26 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM `contractor_submitted_tenders` cst 
+                                       ' at line 7 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT ti.tende...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT ti.tende...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT ti.tende...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1998): CodeIgniter\Database\BaseConnection->query('SELECT ti.tende...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-09-26 05:28:26 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM `contractor_submitted_tenders` cst 
+                                       ' at line 7
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1998): CodeIgniter\Database\BaseConnection->query('SELECT ti.tender_ref_number tref_number,cst.boq_amount work_value,
+                                                        cst.created_at publishedon,dt.division_name tender_division,
+                                                        dit.district_name tender_district,c.contractor_number con_number,
+                                                        c.contractor_name con_name,c.contractor_companyname con_com_name,
+                                                        d.division_name con_division,di.district_name con_district,cc.category_name cat_name,
+                                                        ccl.class_name class_name,c.contractor_mobile con_mobile,
+                                                FROM `contractor_submitted_tenders` cst 
+                                                left JOIN tender_initiation ti on cst.tender_id=ti.tender_initiation_id
+                                                LEFT JOIN contractors c on cst.contractor_id=c.contractor_id
+                                                LEFT JOIN divisions d on c.contractor_company_division=d.division_id
+                                                LEFT JOIN districts di on c.contractor_company_district=di.district_id
+                                                LEFT JOIN divisions dt on ti.tender_division=dt.division_id
+                                                LEFT JOIN districts dit on ti.tender_district=dit.district_id
+                                                LEFT JOIN contractor_category cc on c.contractor_category=cc.category_id
+                                                LEFT join contractor_class ccl on c.contractor_class=ccl.class_id 
+                                                where c.contractor_status=1 
+                                                AND ti.tender_ref_number IS NOT NULL
+                                                AND dt.division_name IS NOT NULL 
+                                                AND dit.district_name IS NOT NULL 
+                                                AND di.district_name IS NOT NULL
+                                                AND di.district_name IS NOT NULL
+                                                   ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-26 05:29:04 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM `contractor_submitted_tenders` cst 
+                                       ' at line 7 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('SELECT ti.tende...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT ti.tende...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT ti.tende...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(1998): CodeIgniter\Database\BaseConnection->query('SELECT ti.tende...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-09-26 05:29:04 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM `contractor_submitted_tenders` cst 
+                                       ' at line 7
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(1998): CodeIgniter\Database\BaseConnection->query('SELECT ti.tender_ref_number tref_number,cst.boq_amount work_value,
+                                                        cst.created_at published_on,dt.division_name tender_division,
+                                                        dit.district_name tender_district,c.contractor_number con_number,
+                                                        c.contractor_name con_name,c.contractor_companyname con_com_name,
+                                                        d.division_name con_division,di.district_name con_district,cc.category_name cat_name,
+                                                        ccl.class_name class_name,c.contractor_mobile con_mobile,
+                                                FROM `contractor_submitted_tenders` cst 
+                                                left JOIN tender_initiation ti on cst.tender_id=ti.tender_initiation_id
+                                                LEFT JOIN contractors c on cst.contractor_id=c.contractor_id
+                                                LEFT JOIN divisions d on c.contractor_company_division=d.division_id
+                                                LEFT JOIN districts di on c.contractor_company_district=di.district_id
+                                                LEFT JOIN divisions dt on ti.tender_division=dt.division_id
+                                                LEFT JOIN districts dit on ti.tender_district=dit.district_id
+                                                LEFT JOIN contractor_category cc on c.contractor_category=cc.category_id
+                                                LEFT join contractor_class ccl on c.contractor_class=ccl.class_id 
+                                                where c.contractor_status=1 
+                                                AND ti.tender_ref_number IS NOT NULL
+                                                AND dt.division_name IS NOT NULL 
+                                                AND dit.district_name IS NOT NULL 
+                                                AND di.district_name IS NOT NULL
+                                                AND di.district_name IS NOT NULL
+                                                   ')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->controctorApply()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

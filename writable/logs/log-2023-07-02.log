@@ -1,0 +1,27 @@
+ERROR - 2023-07-02 14:02:30 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '??9??M??z?hré' at line 8 in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select a.*,b.go...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select a.*,b.go...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select a.*,b.go...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Helpers/tender_helper.php(101): CodeIgniter\Database\BaseConnection->query('select a.*,b.go...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(2645): getTenderDetails('65\x12\x86\x8C\x069\xA9\xDDM\xE9\xDDz\xB7h...')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->viewTender('65\x12\x86\x8C\x069\xA9\xDDM\xE9\xDDz\xB7h...')
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-02 14:02:30 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '??9??M??z?hré' at line 8
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Helpers/tender_helper.php(101): CodeIgniter\Database\BaseConnection->query('select a.*,b.govt_order_id,b.govt_order_name,b.go_number,b.go_amount,b.go_date,c.division_id,c.division_name,d.district_id,d.district_name,e.work_type_id,e.work_type_main,e.work_type_sub,f.bid_type
+         FROM tender_initiation a 
+         join govt_orders b on a.tender_govt_id = b.govt_order_id 
+         join divisions c on a.tender_division = c.division_id 
+         join districts d on a.tender_district = d.district_id 
+         join work_type e on a.work_type_sub_cat_id = e.work_type_id
+         join bid_type f on a.tender_bid_type = f.bid_type_id
+         where a.tender_initiation_id =65†Œ9©İMéİz·hréÛ')
+ 2 APPPATH/Controllers/TendersController.php(2645): getTenderDetails('65†Œ9©İMéİz·hréÛ')
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewTender('65†Œ9©İMéİz·hréÛ')
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

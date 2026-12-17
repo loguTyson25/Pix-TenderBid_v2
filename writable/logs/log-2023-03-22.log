@@ -1,0 +1,38 @@
+ERROR - 2023-03-22 17:16:32 --> mysqli_sql_exception: Unknown column 'b.created_at' in 'field list' in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php:295
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/MySQLi/Connection.php(295): mysqli->query('select a.*,b.*,...', 0)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('select a.*,b.*,...')
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Database/BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('select a.*,b.*,...')
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/TendersController.php(928): CodeIgniter\Database\BaseConnection->query('select a.*,b.*,...')
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('10')
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-03-22 17:16:32 --> Unknown column 'b.created_at' in 'field list'
+in SYSTEMPATH/Database/BaseConnection.php on line 645.
+ 1 APPPATH/Controllers/TendersController.php(928): CodeIgniter\Database\BaseConnection->query('select a.*,b.*,b.created_at as contractor_submitted_date from contractors a join contractor_submitted_tenders b on a.contractor_id = b.contractor_id  WHERE a.contractor_id in (12,122) and b.tender_id=10')
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('10')
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-22 17:18:39 --> syntax error, unexpected ';', expecting ')'
+in APPPATH/Views/tender/viewAndopenSession.php on line 725.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 3 APPPATH/Controllers/TendersController.php(947): view('tender/viewAndopenSession', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('10')
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-22 17:26:54 --> Argument 1 passed to getIndianCurrency() must be of the type float, null given, called in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Views/tender/viewAndopenSession.php on line 731
+in APPPATH/Helpers/tender_helper.php on line 2.
+ 1 APPPATH/Views/tender/viewAndopenSession.php(731): getIndianCurrency(null)
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/viewAndopenSession.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/viewAndopenSession', [], true)
+ 5 APPPATH/Controllers/TendersController.php(947): view('tender/viewAndopenSession', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->viewAndopenSession('10')
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

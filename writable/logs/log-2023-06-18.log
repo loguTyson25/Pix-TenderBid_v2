@@ -1,0 +1,129 @@
+CRITICAL - 2023-06-18 16:54:30 --> syntax error, unexpected '}'
+in APPPATH/Views/contractors/assigned.php on line 142.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('contractors/assigned', [], true)
+ 3 APPPATH/Controllers/ContractorsController.php(1978): view('contractors/assigned', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->assigned()
+ 5 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 6 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-18 17:06:45 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2244): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:06:45 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:06:45 --> 
+ERROR - 2023-06-18 17:11:02 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:11:02 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:11:02 --> 
+ERROR - 2023-06-18 17:11:51 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:11:51 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:11:51 --> 
+ERROR - 2023-06-18 17:14:43 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:14:43 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:14:43 --> 
+ERROR - 2023-06-18 17:16:23 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to smtp.googlemail.com:587 (Network is unreachable) in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('smtp.googlemail...', 587, 101, 'Network is unre...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:16:23 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:16:23 --> 
+ERROR - 2023-06-18 17:21:13 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:21:13 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:21:13 --> 
+ERROR - 2023-06-18 17:22:02 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tc1b6wl0e...', 1868, Array)
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/app/Controllers/ContractorsController.php(2254): CodeIgniter\Email\Email->send()
+#6 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+#7 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+#8 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/public/index.php(68): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-06-18 17:22:02 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:22:02 --> 
+ERROR - 2023-06-18 17:23:43 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-06-18 17:23:43 --> 220-sg2plzcpnl479130.prod.sin2.secureserver.net ESMTP Exim 4.95 #2 Sun, 18 Jun 2023 10:23:41 -0700 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+hello: 250-sg2plzcpnl479130.prod.sin2.secureserver.net Hello etender.pixoustech.com [184.168.115.185]
+250-SIZE 52428800
+250-8BITMIME
+250-PIPELINING
+250-PIPE_CONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+Failed to authenticate password. Error: 535 Incorrect authentication data
+

@@ -1,0 +1,6 @@
+CRITICAL - 2023-06-26 18:24:10 --> Cannot pass parameter 1 by reference
+in APPPATH/Controllers/ContractorsController.php on line 2291.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ContractorsController->mailtest()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ContractorsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

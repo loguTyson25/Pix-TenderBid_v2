@@ -1,0 +1,143 @@
+CRITICAL - 2025-04-04 06:12:49 --> Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+in SYSTEMPATH/Database/Database.php on line 138.
+ 1 SYSTEMPATH/Database/Database.php(56): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Model.php(154): CodeIgniter\Database\Config::connect()
+ 4 APPPATH/Controllers/Auth.php(16): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 6 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-04 07:33:28 --> Class "App\Models\Auth_Model" not found
+in APPPATH/Controllers/Auth.php on line 17.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-04 07:35:46 --> Class "App\Models\Auth_Model" not found
+in APPPATH/Controllers/Auth.php on line 17.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-04 07:36:21 --> Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+in SYSTEMPATH/Database/Database.php on line 138.
+ 1 SYSTEMPATH/Database/Database.php(56): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Model.php(154): CodeIgniter\Database\Config::connect()
+ 4 APPPATH/Controllers/Auth.php(17): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 6 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-04 07:40:02 --> Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+in SYSTEMPATH/Database/Database.php on line 138.
+ 1 SYSTEMPATH/Database/Database.php(56): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Model.php(154): CodeIgniter\Database\Config::connect()
+ 4 APPPATH/Controllers/Auth.php(16): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\Auth->__construct()
+ 6 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-04 07:41:10 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 08:01:00 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 08:01:00 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-04 08:01:00 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 08:01:00 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-04 08:01:01 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 08:01:01 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-04 09:15:01 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 09:15:01 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-04 09:15:01 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 09:15:01 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-04-04 09:15:01 --> The framework needs the following extension(s) installed and loaded: intl, mbstring.
+in SYSTEMPATH/CodeIgniter.php on line 226.
+ 1 SYSTEMPATH/CodeIgniter.php(226): CodeIgniter\Exceptions\FrameworkException::forMissingExtension()
+ 2 SYSTEMPATH/CodeIgniter.php(190): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH/index.php(56): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2025-04-04 09:15:01 --> Uncaught Error: Class "Locale" not found in /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php:74
+Stack trace:
+#0 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/I18n/TimeTrait.php(115): CodeIgniter\I18n\Time->__construct()
+#1 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(470): CodeIgniter\I18n\Time::now()
+#2 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/HTTP/ResponseTrait.php(448): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/tc1b6wl0e9qe/public_html/etender.pixoustech.com/system/Debug/Exceptions.php(141): CodeIgniter\HTTP\Response->send()
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#5 {main}
+  thrown
+in SYSTEMPATH/I18n/TimeTrait.php on line 74.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

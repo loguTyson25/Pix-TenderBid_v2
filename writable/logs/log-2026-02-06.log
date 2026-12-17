@@ -1,0 +1,63 @@
+CRITICAL - 2026-02-06 10:06:48 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 411.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:08:29 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 265.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:42:34 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 271.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:45:34 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 272.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:45:51 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 272.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:52:24 --> Cannot use try without catch or finally
+in APPPATH/Controllers/apiTenderAwardController.php on line 277.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-06 10:56:07 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 272.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:57:36 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 271.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:57:40 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 271.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:57:53 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 271.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-06 10:57:56 --> Call to undefined method App\Controllers\apiTenderAwardController::encrypt_decrypt()
+in APPPATH/Controllers/apiTenderAwardController.php on line 271.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\apiTenderAwardController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\apiTenderAwardController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

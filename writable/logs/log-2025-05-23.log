@@ -1,0 +1,48 @@
+CRITICAL - 2025-05-23 10:35:56 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:37:08 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:38:05 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:40:33 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:40:41 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:41:27 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:48:09 --> Class 'App\Controllers\UserModel' not found
+in APPPATH/Controllers/ReportsController.php on line 20.
+ 1 SYSTEMPATH/CodeIgniter.php(906): App\Controllers\ReportsController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-23 10:55:35 --> Call to undefined method App\Controllers\Auth::where()
+in APPPATH/Controllers/ReportsController.php on line 218.
+ 1 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\ReportsController->index()
+ 2 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportsController))
+ 3 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,11 @@
+CRITICAL - 2023-06-10 09:51:24 --> Illegal string offset 'department_id'
+in APPPATH/Views/tender/initiate.php on line 73.
+ 1 APPPATH/Views/tender/initiate.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Illegal string offset \'department_id\'', 'APPPATH/Views/tender/initiate.php', 73, [...])
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/tender/initiate.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1177): CodeIgniter\View\View->render('tender/initiate', [], true)
+ 5 APPPATH/Controllers/TendersController.php(774): view('tender/initiate', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\TendersController->create()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TendersController))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(68): CodeIgniter\CodeIgniter->run()
